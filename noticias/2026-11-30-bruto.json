@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "gerado_em": "2026-11-30T22:32:11.076496+00:00",
+  "janela_inicio": "2026-11-23T22:32:11.076496+00:00",
+  "fontes_tentadas": 19,
+  "fontes_com_erro": 17,
+  "itens_na_janela_dedup": 0,
+  "itens_novos": 0,
+  "descartados_filtro": 18,
+  "degradada": true
+ },
+ "log": [
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "url": "https://news.google.com/rss/search?q=%22rochas+ornamentais%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] \"setor de rochas\"",
+   "url": "https://news.google.com/rss/search?q=%22setor+de+rochas%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "url": "https://news.google.com/rss/search?q=%22m%C3%A1rmore+e+granito%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] quartzito exportação",
+   "url": "https://news.google.com/rss/search?q=quartzito+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] Centrorochas",
+   "url": "https://news.google.com/rss/search?q=Centrorochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] Abirochas",
+   "url": "https://news.google.com/rss/search?q=Abirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] Sindirochas",
+   "url": "https://news.google.com/rss/search?q=Sindirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] \"Vitória Stone Fair\"",
+   "url": "https://news.google.com/rss/search?q=%22Vit%C3%B3ria+Stone+Fair%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] \"pedras naturais\" exportação",
+   "url": "https://news.google.com/rss/search?q=%22pedras+naturais%22+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[pt] rochas tarifa Estados Unidos granito",
+   "url": "https://news.google.com/rss/search?q=rochas+tarifa+Estados+Unidos+granito+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+granite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[en] \"Brazilian quartzite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[en] \"dimension stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22dimension+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22natural+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[it] marmo granito Brasile",
+   "url": "https://news.google.com/rss/search?q=marmo+granito+Brasile+when%3A30d&hl=it&gl=IT&ceid=IT:it",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "GN[es] \"rocas ornamentales\" Brasil",
+   "url": "https://news.google.com/rss/search?q=%22rocas+ornamentales%22+Brasil+when%3A30d&hl=es-419&gl=AR&ceid=AR:es-419",
+   "http": 503,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "HTTPError 503: Service Unavailable | <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 10,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "url": "https://revistaminerios.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 8,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  }
+ ],
+ "itens": [],
+ "descartados_filtro": [
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Review: Dragon Quest Monsters: The Withered World é uma aventura carismática com foco na diversão e na criatividade",
+   "link": "https://www.folhavitoria.com.br/games/review-dragon-quest-monsters-the-withered-world-e-uma-aventura-carismatica-com-foco-na-diversao-e-na-criatividade/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Sem concorrentes, instituto arremata concessão do polo gastronômico do Canal de Camburi",
+   "link": "https://www.folhavitoria.com.br/cotidiano/sem-concorrentes-instituto-arremata-concessao-do-polo-gastronomico-do-canal-de-camburi/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Licitação de R$ 65,7 milhões para novo corredor de ônibus em Vila Velha é suspensa",
+   "link": "https://www.folhavitoria.com.br/transito/licitacao-de-r-657-milhoes-para-novo-corredor-de-onibus-em-vila-velha-e-suspensa/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Ataque a tiros deixa um morto e um ferido em Vila Velha",
+   "link": "https://www.folhavitoria.com.br/policia/ataque-a-tiros-deixa-um-morto-e-um-ferido-em-vila-velha/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Supermercados do ES avaliam fechar uma hora mais cedo a partir de 2027",
+   "link": "https://www.folhavitoria.com.br/economia/supermercados-do-es-avaliam-fechar-uma-hora-mais-cedo-a-partir-de-2027/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "“Novas paralisações não estão descartadas”, diz presidente do Sindirodoviários",
+   "link": "https://www.folhavitoria.com.br/transito/novas-paralisacoes-nao-estao-descartadas-diz-presidente-do-sindirodoviarios/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Judocas do ES sobem ao pódio no Pan-Americano em Cancún, no México",
+   "link": "https://www.folhavitoria.com.br/esportes/judocas-do-es-sobem-ao-podio-no-pan-americano-em-cancun-no-mexico/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Desenvolvedor: Espírito Santo ganha espaço no mercado bilionário de games",
+   "link": "https://www.folhavitoria.com.br/economia/desenvolvedor-espirito-santo-ganha-espaco-no-mercado-bilionario-de-games/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Hugo Cibien encerra a temporada de 2026 na Copa Truck com pódio",
+   "link": "https://www.folhavitoria.com.br/esportes/hugo-cibien-encerra-a-temporada-de-2026-na-copa-truck-com-podio/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "PSD de Kassab deve assumir Ministério das Cidades no governo Lula",
+   "link": "https://www.folhavitoria.com.br/politica/psd-de-kassab-deve-assumir-ministerio-das-cidades-no-governo-lula/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Canadense adquire mina de ouro da Bemisa no Pará por US$ 135 milhões",
+   "link": "https://revistaminerios.com.br/canadense-adquire-mina-de-ouro-da-bemisa-no-para-por-us-135-milhoes/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Na Bauma China 2026, marcas chinesas focam em atender setor de mineração",
+   "link": "https://revistaminerios.com.br/bauma-china-2026-destaca-solucoes-para-mineracao/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Prospectiva relata cobre de alto teor em sondagem no projeto São Francisco, no Nordeste",
+   "link": "https://revistaminerios.com.br/cobre-de-alto-teor-projeto-sao-francisco/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "CBSI firma contrato de R$ 734 milhões para expansão da Planta P15 da CSN Mineração",
+   "link": "https://revistaminerios.com.br/cbsi-expansao-planta-p15-csn-mineracao/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Anglo American abre 43 vagas de estágio para estudantes de nível superior e técnico",
+   "link": "https://revistaminerios.com.br/estagio-anglo-american-2027-vagas-inscricoes/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Bauma China 2026: máquinas elétricas, equipamentos autônomos e inteligência artificial ganham destaque",
+   "link": "https://revistaminerios.com.br/bauma-china-2026-maquinas-eletricas-autonomas/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "BHP planeja investir até US$ 17,4 bilhões para dobrar produção de cobre na Austrália",
+   "link": "https://revistaminerios.com.br/bhp-investimento-producao-cobre-australia/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Exportações de cobre do Pará para a Índia crescem 850% e superam US$ 1 bilhão em 2026",
+   "link": "https://revistaminerios.com.br/exportacoes-cobre-para-india-2026/"
+  }
+ ]
+}
