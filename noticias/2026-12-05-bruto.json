@@ -1,0 +1,401 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-05T17:57:20.775347+00:00",
+  "janela_inicio": "2026-11-28T17:57:20.775347+00:00",
+  "fontes_tentadas": 19,
+  "fontes_com_erro": 0,
+  "itens_na_janela_dedup": 5,
+  "itens_novos": 2,
+  "descartados_filtro": 29,
+  "degradada": false
+ },
+ "log": [
+  {
+   "fonte": "GN[pt] \"setor de rochas\"",
+   "url": "https://news.google.com/rss/search?q=%22setor+de+rochas%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 11,
+   "na_janela": 5,
+   "relevantes": 5,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Centrorochas",
+   "url": "https://news.google.com/rss/search?q=Centrorochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 6,
+   "na_janela": 3,
+   "relevantes": 3,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "url": "https://news.google.com/rss/search?q=%22rochas+ornamentais%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 18,
+   "na_janela": 3,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Abirochas",
+   "url": "https://news.google.com/rss/search?q=Abirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Sindirochas",
+   "url": "https://news.google.com/rss/search?q=Sindirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "url": "https://news.google.com/rss/search?q=%22m%C3%A1rmore+e+granito%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 2,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] quartzito exportação",
+   "url": "https://news.google.com/rss/search?q=quartzito+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Vitória Stone Fair\"",
+   "url": "https://news.google.com/rss/search?q=%22Vit%C3%B3ria+Stone+Fair%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 12,
+   "na_janela": 3,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"pedras naturais\" exportação",
+   "url": "https://news.google.com/rss/search?q=%22pedras+naturais%22+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 1,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] rochas tarifa Estados Unidos granito",
+   "url": "https://news.google.com/rss/search?q=rochas+tarifa+Estados+Unidos+granito+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+granite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian quartzite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"dimension stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22dimension+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22natural+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 6,
+   "na_janela": 2,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[it] marmo granito Brasile",
+   "url": "https://news.google.com/rss/search?q=marmo+granito+Brasile+when%3A30d&hl=it&gl=IT&ceid=IT:it",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[es] \"rocas ornamentales\" Brasil",
+   "url": "https://news.google.com/rss/search?q=%22rocas+ornamentales%22+Brasil+when%3A30d&hl=es-419&gl=AR&ceid=AR:es-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 10,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "url": "https://revistaminerios.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 9,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  }
+ ],
+ "itens": [
+  {
+   "titulo": "Evair de Melo e empresários do setor de rochas naturais participam de encontro com senadores em MG - Aqui Notícias",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3o1QW04LVBaYVdRTC1jdjk5ZzhpUVFCUXJpa3ptbld2Y0l0cGxXWks1TkY1elNRY2tWRGROQkJIdEtYZ3cyNlNfNVltaDV5NVJHTS1GZk1hM2RqcXVsRGx2UnBSMzZjMFIweWpsZmNxaVhtQWZtSWFVQXA5RTNYeWtrRVZURVhXU3RsYXlZamM1dm9RWS03LU1IT0FQNTA5elNSM1F1bDFidDJ2NTI3ZlRGUEpvSlhlT2pncTZvb2RFUlBjVWNEb1pGSUY?oc=5",
+   "publicado": "2026-12-05T12:28:59+00:00",
+   "resumo": "Evair de Melo e empresários do setor de rochas naturais participam de encontro com senadores em MG &nbsp;&nbsp; Aqui Notícias",
+   "veiculo": "Aqui Notícias",
+   "relevancia": "forte:setor de rochas",
+   "elos_pre": [],
+   "chave": "evair de melo e empresarios do setor de rochas naturais participam de encontro com senadores em mg",
+   "fontes": [
+    "GN[pt] \"setor de rochas\"",
+    "GN[pt] Sindirochas"
+   ]
+  },
+  {
+   "titulo": "O dilema capixaba das rochas: entre o protagonismo industrial e a nova geografia do setor - A Gazeta",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWlc1OWdQZHRNNXhzM3hNeEF4Y0hKTE5oWWxheFU4Vk1uNTNoQy1oWlhHVkh6NEhZODh0MzdoZ3ZNb1VZMjZIdDNyV1F1V3gwcTlnWUFWczdVeVZ4UjZhaExPX0xnOTRKNnhqOHFfNlNRUGpCWHg2X09CNk9YOFFESGliSmRWODh3ZTY3MmpHSEN0c1Fac0I5Yk9KbVZhVnl5anRhN1ZtbHhEM1VyX2RpanJLSC1iQUZOTk10Q0dtRkx1Q2s0dDlLSjlJS3FSNEl6ZnpQWFRabDAydVRYSkt4ellidjNYdw?oc=5",
+   "publicado": "2026-12-05T06:00:00+00:00",
+   "resumo": "O dilema capixaba das rochas: entre o protagonismo industrial e a nova geografia do setor &nbsp;&nbsp; A Gazeta",
+   "veiculo": "A Gazeta",
+   "relevancia": "forte:setor - a gazeta o dilema capixaba das rochas",
+   "elos_pre": [],
+   "chave": "o dilema capixaba das rochas entre o protagonismo industrial e a nova geografia do setor",
+   "fontes": [
+    "GN[pt] \"rochas ornamentais\"",
+    "GN[pt] \"setor de rochas\"",
+    "GN[pt] Abirochas"
+   ]
+  }
+ ],
+ "descartados_filtro": [
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "titulo": "Polidor de Mármore e Granito (na Construção): salário 2026 - Portal Salário",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDBlT3d1Q1Iwc3czRko2Qk1vbW51anFSWWRzcXl3ZXJNN2hxdFVYZXFtQzJkZWR2d0k2VjU5bHVxVVU5U2QyRWpOZ3g3U1dCZklMNkJpV1FuNUZIZWR4NDctTzd6d3VNeGVmelFLbzZ6ZkVTS1dfNURVMzg4OUJUUkVQRmdSVG1IY2lJai04WnFvTVFPSUE?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "titulo": "CONFIRA AS VAGAS DE EMPREGO DISPONÍVEIS EM GUARAPARI - TV Guarapari",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN0lTVjR0WkJLSU85bWJOdl8xeXQ2dElMeXRwd2hVQ2hBMHZjdVY4TkhXMHZtclBfVzJDeDlKcTJjMXlrckdqckR1b0dDelRnSUZHZGNQMEJzODFfaGNDUkVBZ3JtRnVOcjE4RE54aWtyelZCMV9vNUo4LUZ5R0pYQm9wd19PX1k?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Mármore de Mato Grosso poderá ganhar processamento industrial na ZPE de Cáceres - Expressão Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkVOWlFtcmFzcXFkWEZzZ1B6SEYxbEdEbVFsU3ZNYUFKcDQyd1JraDJUb3FDU3I3bEN2RF9pVzJnSjFOYTRjdGZ4NkRSTy13X1VCcnZVRTFlcFhfczVYUzVTRmtaMVB6bVJzbmlPOTFXUTRJOER1cFZVMDIwWG5JYXpuaTRHZTNfblA5Q0wzU05pd24xVmFCWThSb2UwR2o4TnFBWDZwUWFheXByS3dQQlBIX3NJOEZQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "AIMC 2026: Angola quer ir além da extracção e transformar os minerais em casa - Jornal Mercado",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjlUZHh6bFRneVdfdGRKTVZxNjZnUVI0elVFaG9XOVVvT3gxWGtCQ3pwM09mUTFZVFh0TUNvcXlnU3k3SlQ5aXNaa0ZfOVBaYTl5RDUtWmhlTTJaZXZBeGdxS05hOVE1NFY2VFlLdzVUbG96ZVZ4dTM4alV5TkpudmVycW54NDFueExUd0Eya2FTZkxRWVNTN2dHN2JTMlJ6?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"pedras naturais\" exportação",
+   "titulo": "Inauguração do Pavilhão Nacional Italiano na Ceramics Vietnam & Stone Vietnam 2026 - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUk9rajg4Mm9kNjNQQVNBbnRsVWQwQkFYcWJzSndSS3dGc3ZEZFpqNG9ObWl5Y3l3aThOTGtkNmVQRDZaNEtCZ3B3SkZ5NW9SWGxiWnZ1NnlXT3NiaEtYcF9teVRQM0NiZXd1X1RnNTRIT0JBb3ltdWxaWTNSWG5ZOVhRNWxFTGlxRkVIc0RvT213Q2xYU3ZscXF6a1Bjalp4?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Evair de Melo recebe título de Cidadão Cachoeirense 30 anos após se formar na cidade - Jornal Espírito Santo Notícias",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclVpUUR6QnlWRGJJLUFVb3dsTlBnUlNpNmc1ZDl1bUlzdi1HTjRtaHhiWHBud1VUdmg5amRoNWNoTk9LYUZHVGZtV1JNeEQ2aFpkdUVMR180ZC1oNDZMQ2FyY2FOeEotRFMtYTVkYjdXdEdUVDVUNnIzX1gzZkVuREdEYmRjbXMwaUVFakg1QUtDU0F1RFNoODg2WDFuS2V2djIwbk43QkxQdXdBVjZzVW9hWVJqX1VHdUhOTUVkdw?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "BR 101 terá interdição total nesta quarta (2) e quinta-feira (3) em Fundão - A Gazeta",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHZxcjRubHZQN2kxSHUzNk5XY3ZwRW1zN1FEMEZrRU50aTNQeGlWSGlES1dVUl9WM1VUb1dVOXl4R2dILTNaaGZvVXE5d0tBdFJIa3BFTVVUdTZZUDI2YTlyaWYtYzZpRFpqV2xzY1o5Q0tJUXJ2b1lzSmU0VEZ4WVV1ZnJSbHp3eWJBNFFNSmNhQVJiRWFpZldSVngyQ1FhM1oxN1FDWTJIcGlw?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Ônibus do Transcol é destruído por incêndio em Vila Velha - A Gazeta",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "titulo": "Carmel Stone Imports to Open San Francisco Showroom for Architects, Designers and Trade Professionals - The Journal News | lohud.com",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQjRvcFJDU3BJcGNCQk11eGpOREFEMG9hQmdQekQ4ZjNTVGpTaTM0YklpcVJ5WklUcW9sakc3Tnh5SkItT2VNVGV6QVU0NkliUHVfcnI4XzJHd2l5alpDUW9jRTFYbDg4dUREa0dDaDFiaVlIMlVRczRKMjJIQTJBcmhtRWJEMGJ0bUQ4Z09tcGdvaTVGMDdnQWNRN0YwVEx5WGJ1b2JaOEh6Y1NzMW53Yml1SGtMVDVGZ1hfeURrZGlkTVRudk4yTVZmQkV0SENOS3JQaDNiakE5eWZyTE03Rm9MUDA?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "titulo": "Guns, Charlie Brown Jr. and Cazuza eyewear - 89 A Rádio Rock",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSm1mdXdnOGVrVktqYkxJRXBfbW4yaFFtTkQxQWlKa044Q1dZRWJtbVduVWZneHhSSVNYbVktTnhoNFFxYTVIT3o3U1RGU3JUTW5td2hvYzNPeW1URHR1aUlBMjJaV3lRX05HaC1QYng1elgxXzVDUEh4dHRTZUZhYlp5clFrbmREMU4yeUZlNW5YUzI5ZDdSYWdZYw?oc=5"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Manifestantes queimam pneus e bloqueiam via após homem ser baleado em Vila Velha",
+   "link": "https://www.folhavitoria.com.br/policia/manifestantes-queimam-pneus-e-bloqueiam-via-apos-homem-ser-baleado-em-vila-velha/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Chef de Família: assista à temporada 2026 do reality da TV Vitória/Record",
+   "link": "https://www.folhavitoria.com.br/gastronomia/chef-de-familia-assista-a-temporada-2026-do-reality-da-tv-vitoria-record-3/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Estudante de medicina atropela e arrasta mulher em situação de rua em Vitória",
+   "link": "https://www.folhavitoria.com.br/transito/estudante-de-medicina-atropela-e-arrasta-mulher-em-situacao-de-rua-em-vitoria/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Jovem de 17 anos esfaqueia namorado após ciúmes de curtida em rede social",
+   "link": "https://www.folhavitoria.com.br/policia/jovem-de-17-anos-esfaqueia-namorado-apos-ciumes-de-curtida-em-rede-social/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Quatro pessoas morrem e 23 ficam feridas após capotamento de ônibus em MG",
+   "link": "https://www.folhavitoria.com.br/transito/quatro-pessoas-morrem-e-mais-23-ficam-feridas-apos-capotamento-de-onibus-em-juiz-de-fora-em-mg/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Sistema da Delegacia Online do ES é alvo de ataque hacker e site fica fora do ar",
+   "link": "https://www.folhavitoria.com.br/policia/sistema-da-delegacia-online-e-alvo-de-ataque-hacker-e-site-fica-fora-do-ar/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Greve do Transcol: Justiça determina circulação de 70% da frota nos horários de pico",
+   "link": "https://www.folhavitoria.com.br/cotidiano/justica-determina-70-da-frota-do-transcol-nos-horarios-de-pico-durante-greve/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Mulher de 60 anos é morta a facadas dentro da própria casa na Serra",
+   "link": "https://www.folhavitoria.com.br/policia/mulher-de-60-anos-e-morta-a-facadas-dentro-da-propria-casa-na-serra/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Homem é flagrado levando semáforo destruído após acidente com capotamento em Vila Velha",
+   "link": "https://www.folhavitoria.com.br/transito/homem-e-flagrado-levando-semaforo-destruido-apos-acidente-com-capotamento-em-vila-velha/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Neve, pista de patinação e presépio: veja roteiro das Vilas de Natal na Grande Vitória",
+   "link": "https://www.folhavitoria.com.br/cultura/entretenimento/neve-pista-de-patinacao-e-presepio-veja-roteiro-das-vilas-de-natal-na-grande-vitoria/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Regulação e licença social para operar pautam debates no IMXP 2026",
+   "link": "https://revistaminerios.com.br/licenca-social-para-operar-imxp-2026/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "InterCement substitui combustível fóssil por resíduos nos fornos de suas operações",
+   "link": "https://revistaminerios.com.br/coprocessamento-de-residuos/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Gold Mountain apresenta resultados promissores de terras raras de seuprojeto na Bahia",
+   "link": "https://revistaminerios.com.br/terras-raras-na-bahia/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Investimentos da Vale em 2027 devem alcançar até US$ 5,7 bi",
+   "link": "https://revistaminerios.com.br/vale-day-2026-investimentos-producao/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "St George firma contrato comercial de 20% da produção de terras raras",
+   "link": "https://revistaminerios.com.br/projeto-araxa-contrato-terras-raras/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Controle da Nexa é vendido para a sueca Boliden em operação de US$ 1,3 bilhão",
+   "link": "https://revistaminerios.com.br/rascboliden-compra-controle-da-nexaunho-automatico/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Atlas anuncia recurso de grafite de projeto em MG 70% maior do que a1ª estimativa",
+   "link": "https://revistaminerios.com.br/atlas-recurso-de-grafite-70-por-cento-maior-em-mg/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Canadense adquire mina de ouro da Bemisa no Pará por US$ 135 milhões",
+   "link": "https://revistaminerios.com.br/aquisicao-de-mina-de-ouro/"
+  },
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "titulo": "Na Bauma China 2026, marcas chinesas focam em atender setor de mineração",
+   "link": "https://revistaminerios.com.br/bauma-china-2026-destaca-solucoes-para-mineracao/"
+  }
+ ]
+}
