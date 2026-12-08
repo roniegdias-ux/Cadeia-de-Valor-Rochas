@@ -1,10 +1,10 @@
 # Anexo estatístico — mapeamento da cadeia de rochas ornamentais
 
-Gerado em 2026-11-08 por `mapeamento.py` a partir de `dados/series/` e `biblio/corpus.jsonl`. Valores em US$ correntes (FOB). Recorte NCM validado contra os Informes Abirochas (diferença de 0,1–0,2%).
+Gerado em 2026-12-08 por `mapeamento.py` a partir de `dados/series/` e `biblio/corpus.jsonl`. Valores em US$ correntes (FOB). Recorte NCM validado contra os Informes Abirochas (diferença de 0,1–0,2%).
 
 ## A1. Exportação brasileira de rochas ornamentais, 1997–2026
 
-_2026 parcial: jan–10. Quartzito (NCM 2506.20) só existe na série a partir de 2007; antes disso o grupo silicático bruto está subestimado._
+_2026 parcial: jan–11. Quartzito (NCM 2506.20) só existe na série a partir de 2007; antes disso o grupo silicático bruto está subestimado._
 
 | Ano | US$ mi FOB | Mil t | US$/t médio | % beneficiadas no valor | US$/t beneficiadas | US$/t brutas silicáticas |
 |---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ _2026 parcial: jan–10. Quartzito (NCM 2506.20) só existe na série a partir d
 | 2023 | 1.111,0 | 1.819 | 611 | 73,3% | 936 | 286 |
 | 2024 | 1.255,0 | 2.050 | 612 | 73,1% | 1.079 | 259 |
 | 2025 | 1.475,3 | 2.110 | 699 | 72,0% | 1.294 | 302 |
-| 2026 | 1.251,4 | 1.777 | 704 | 70,3% | 1.334 | 318 |
+| 2026 | 1.363,1 | 1.906 | 715 | 71,6% | 1.338 | 313 |
 
 ## A2. Destinos — 2025
 
@@ -71,7 +71,6 @@ Destino por grupo (% do **peso**):
 
 | Mês | US$ mi total | US$ mi EUA | % EUA |
 |---|---|---|---|
-| 2024-11 | 103,3 | 63,9 | 61,9% |
 | 2024-12 | 124,6 | 75,8 | 60,8% |
 | 2025-01 | 127,8 | 75,3 | 58,9% |
 | 2025-02 | 101,4 | 63,0 | 62,1% |
@@ -91,10 +90,11 @@ Destino por grupo (% do **peso**):
 | 2026-04 | 146,7 | 83,6 | 57,0% |
 | 2026-05 | 116,4 | 62,4 | 53,6% |
 | 2026-06 | 163,1 | 94,0 | 57,6% |
-| 2026-07 | 123,9 | 61,4 | 49,5% |
+| 2026-07 | 123,9 | 61,3 | 49,5% |
 | 2026-08 | 124,3 | 71,4 | 57,4% |
 | 2026-09 | 131,6 | 64,8 | 49,3% |
-| 2026-10 | 167,4 | 100,2 | 59,9% |
+| 2026-10 | 167,4 | 100,3 | 59,9% |
+| 2026-11 | 111,6 | 75,8 | 67,9% |
 
 ## A4. Polos exportadores — % do valor por UF
 
@@ -136,16 +136,16 @@ _UN Comtrade, declarado pelo exportador. Sem quartzito 2506.20, por isso o Brasi
 
 | País | 2005 | 2010 | 2015 | 2020 | 2024 | 2025 |
 |---|---|---|---|---|---|---|
-| China | 2.220,5 | 4.099,4 | 7.547,9 | 5.751,9 | 4.044,6 | 3.368,3 |
-| Itália | 2.150,6 | 2.025,8 | 2.225,5 | 1.749,3 | 2.312,7 | 2.381,1 |
-| Turquia | 804,5 | 1.560,2 | 1.904,9 | 1.733,8 | 1.948,6 | 2.099,6 |
-| Índia | 964,5 | 1.411,6 | 1.809,1 | 1.961,5 | 1.701,7 | 1.849,3 |
-| Brasil | 776,4 | 953,9 | 1.185,3 | 933,6 | 1.152,4 | 1.330,9 |
-| Espanha | 1.142,0 | 1.026,0 | 958,7 | 775,8 | 813,7 | 844,4 |
-| Portugal | 283,2 | 405,3 | 377,8 | 422,0 | 488,8 | 509,8 |
-| Grécia | 131,5 | 242,3 | 305,5 | 350,3 | 375,7 | 368,9 |
-| Egito | 125,9 | 259,1 | 246,0 | 201,8 | 464,7 | 319,0 |
-| EUA | 112,5 | 128,0 | 161,5 | 110,0 | 142,3 | 119,2 |
+| China | 2.220,5 | 4.099,4 | 15.935,0 | 13.110,2 | 9.104,6 | 7.670,8 |
+| Itália | 2.150,6 | 2.025,8 | 4.126,2 | 3.242,8 | 4.257,1 | 4.356,2 |
+| Turquia | 804,5 | 1.560,2 | 2.945,2 | 2.836,4 | 3.316,5 | 3.575,1 |
+| Índia | 964,5 | 1.411,6 | 2.863,2 | 3.209,4 | 3.148,9 | 3.289,9 |
+| Brasil | 776,4 | 953,9 | 2.145,4 | 1.738,0 | 2.181,8 | 2.539,5 |
+| Espanha | 1.142,0 | 1.026,0 | 1.722,4 | 1.652,7 | 1.717,2 | 1.696,5 |
+| Portugal | 283,2 | 405,3 | 624,1 | 669,1 | 792,1 | 827,2 |
+| Egito | 125,9 | 259,1 | 460,0 | 392,1 | 922,2 | 632,5 |
+| Grécia | 131,5 | 242,3 | 468,2 | 506,7 | 593,3 | 599,3 |
+| EUA | 112,5 | 128,0 | 380,4 | 296,3 | 357,0 | 314,5 |
 
 Preço médio de exportação de beneficiadas (SH 6802), 2024:
 
@@ -230,21 +230,21 @@ Fonte: ANM, Relatório Anual de Lavra (dados abertos, `Producao_Bruta.csv`), sub
 
 ## A11. Literatura — núcleo Brasil (NÃO TRIADA)
 
-Corpus total: 7621 obras; escopo Brasil: **2357**. Classificação por palavra-chave sobre título e resumo; uma obra pode estar em vários elos. Ainda sem triagem PRISMA.
+Corpus total: 7709 obras; escopo Brasil: **2389**. Classificação por palavra-chave sobre título e resumo; uma obra pode estar em vários elos. Ainda sem triagem PRISMA.
 
 | Elo | Obras |
 |---|---|
-| E8 resíduos/ambiente | 1499 |
-| E11 tecnologia | 968 |
-| E7 mercado/construção | 824 |
-| E1 lavra | 818 |
-| E6 comércio/exportação | 673 |
-| E3 benef. final | 517 |
-| E9 trabalho/saúde | 327 |
-| E10 governança/política | 299 |
-| E4 insumos/máquinas | 222 |
+| E8 resíduos/ambiente | 1527 |
+| E11 tecnologia | 987 |
+| E7 mercado/construção | 845 |
+| E1 lavra | 826 |
+| E6 comércio/exportação | 684 |
+| E3 benef. final | 526 |
+| E9 trabalho/saúde | 330 |
+| E10 governança/política | 307 |
+| E4 insumos/máquinas | 225 |
 | E2 benef. primário | 218 |
-| E5 logística | 73 |
+| E5 logística | 76 |
 
 | Década | Obras |
 |---|---|
@@ -253,4 +253,4 @@ Corpus total: 7621 obras; escopo Brasil: **2357**. Classificação por palavra-c
 | 1990s | 50 |
 | 2000s | 424 |
 | 2010s | 1014 |
-| 2020s | 861 |
+| 2020s | 893 |
