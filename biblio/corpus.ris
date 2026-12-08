@@ -542,6 +542,26 @@ KW  - E8
 ER  - 
 
 TY  - JOUR
+TI  - ANÁLISE DA INFLUÊNCIA DA VAZÃO DE ÁGUA NO DESEMPENHO DO POLIMENTO DE ROCHAS ORNAMENTAIS
+AU  - Evanizis Dias Frizzera Castilho
+AU  - Lahís Menon de Almeida
+AU  - Thálita Brandão Maurício
+AU  - Tcharllis João da Cunha Demartini
+AU  - Caio Barboza Louzada
+AU  - Murilo Paulino Agrizzi
+PY  - 2026
+JO  - Revista Ifes Ciência
+DO  - 10.36524/ric.v12i1.3495
+UR  - https://doi.org/10.36524/ric.v12i1.3495
+AB  - O polimento de rochas ornamentais é uma etapa essencial do beneficiamento, responsável por conferir brilho, regularidade superficial e valorização estética ao material. Esse processo depende fortemente do uso de água, utilizada para resfriamento, lubrificação e remoção de resíduos abrasivos. Considerando a crescente demanda por práticas industriais sustentáveis e a necessidade de otimização do consumo hídrico, este trabalho avaliou a influência de diferentes vazões de água no polimento do material Verde Ubatuba, analisando seus efeitos sobre o brilho e o desgaste dos abrasivos. A metodologia deste trabalho consistiu na escolha de uma chapa de dimensões 3,03 m x 1,67 m, sendo esta dividida em 3 partes iguais (seções) para o polimento com 3 vazões distintas. As vazões utilizadas foram de 15, 20 e 30 L/min, sendo a última adotada como comparativo entre as demais, haja vista que é o valor mais utilizado em polimentos pelas empresas locais. O processo foi conduzido em politriz semiautomática de um cabeçote com seis abrasivos. Ao final de cada ciclo de abrasivo, estes eram lavados, secos e pesados a fim de obter a massa perdida por ciclo e por vazão. Além disso, a aferição do brilho foi feita por equipamento em malha definida. Os resultados mostraram que a redução da vazão não gerou diferenças significativas na qualidade superficial, com variações máximas de 4% no brilho entre as seções. O desgaste dos abrasivos apresentou oscilações, mas ainda assim mínimo, sendo o levigamento a etapa de maior consumo de abrasivos. Quanto ao consumo hídrico, constatou-se que a redução entre 20 e 15 L/min pode gerar de economia cerca de 1.320 a 1.980 L por chapa beneficiada, sem prejuízo ao desempenho do processo.
+KW  - E3
+KW  - E4
+KW  - E7
+KW  - E8
+KW  - E10
+ER  - 
+
+TY  - JOUR
 TI  - ANÁLISE DA VIABILIDADE TÉCNICA DO USO DE RESÍDUOS DE CORTE DE GRANITO EM SUBSTITUIÇÃO PARCIAL DO AGREGADO MIÚDO NA PRODUÇÃO DE ARGAMASSAS PARA USO GERAL
 AU  - Hyttalo Vinicius Araujo Pinheiro
 AU  - Felipe Gabriel Santos Furtado Cutrim
@@ -1546,6 +1566,7 @@ PY  - 2026
 JO  - Digital Library of Theses and Dissertations  (Universidade de São Paulo)
 DO  - 10.11606/t.14.2026.tde-31082026-140947
 UR  - https://doi.org/10.11606/t.14.2026.tde-31082026-140947
+AB  - Rock extraction for construction and ornamental purposes requires evaluation methods capable of predicting block quality, minimizing waste generation, and promoting greater sustainability in mining activities. The prior identification of internal structures, altered zones, and discontinuities is essential for estimating the value of a block before processing or export. Methods widely used at the quarry-face scale, such as seismic refraction, are not directly applicable to blocks of variable dimensions, since the existence of a refracting horizon is not guaranteed. In addition, tomographic approaches and analyses based exclusively on travel times may present limited resolution for small-scale features, partly due to finite-frequency effects such as \\emph{wavefront healing}. In this work, non-destructive evaluation methodologies based on waveform analysis were developed as a complement to traditional ultrasonic pulse velocity tests, integrating the Wavefront Transmission Test (WTT), the Wavefront Symmetry Test (WST), and numerical modeling with Full Waveform Inversion (FWI). Numerical simulations and experimental tests in quarries demonstrated that waveform-based evaluations, such as the WTT, are sensitive to subtle internal changes that may remain undetected by visual inspection or by analyses restricted to the travel time of transmitted waves. The WST, in turn, provides spatial meaning, at the bench scale, to properties measured at discrete points, delimiting regions where wavefield symmetry is preserved and highlighting zones of probable structural degradation. At the bench scale, however, its interpretation remains predominantly qualitative and dependent on local reference conditions. Exclusively numerical simulations using FWI proved promising for the identification and characterization of internal structures, even with a reduced source-receiver configuration, reinforcing the potential of the technique as an interpretation tool. FWI was not validated with experimental data in this study. In block tests using the WTT, waveform analysis showed greater sensitivity than Ultrasonic Pulse Velocity (UPV) for discriminating internal heterogeneities. A correlation index was proposed to quantify the invariance of the transmitted pulse waveform. In the coaxial arrangement, the block considered homogeneous presented correlation values between 0.83 and 0.88, whereas the block with few fractures presented values between 0.45 and 0.92, and the most highly fractured block showed correlations below 0.55, with some paths close to 0.20. In the non-coaxial arrangement, the homogeneous block presented correlation values between 0.76 and 0.90, whereas the block with few fractures presented values between 0.08 and 0.89. In this arrangement, the greater dispersion of the correlation coefficients made the heterogeneity of the fractured block more evident in comparison with the homogeneous block. These results show that the correlation coefficients depend on the acqui
 KW  - E1
 KW  - E11
 ER  - 
@@ -1704,6 +1725,22 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Characterization and management of waste stone dust – a case study
+AU  - Biljana Kovačević Zelić
+AU  - Mirela Burečić Šafran
+AU  - Petar Hrženjak
+AU  - Luka Tomac
+PY  - 2026
+JO  - CROSBI - Croatian Scientific Bibliography (CroRIS)
+DO  - 10.53243/icsmge2026-249
+UR  - https://doi.org/10.53243/icsmge2026-249
+AB  - A thick-bedded biomicritic limestone, known commercially as Giallo d'Istria, is exploited on several locations on the Istrian peninsula. The long-established production of dimension stone in this area generates considerable amounts of stone waste. One stream of stone dust is produced during the extraction of dimension stone in quarries or underground mines. The other stream is the product of stone processing plants. Both streams are accumulated within the active mine as deposits on the surface and represent an environmental and financial burden for the company, especially due to the fact that the mine operates in one of the most famous tourist regions of the Republic of Croatia. The average annual production of commercially valuable natural stone is 38000 cubic meters of blocks per year. Due to the specific natural geological setting and exploitation method, the losses in the production and processing phase are also inevitable, giving an average amount of 9000 cubic meters of stone waste per year. This research involved determination of physical, index and design properties of waste stone dust. Waste stone dust is classified according to the unified soil classification system and also according to the tailings classification system, as the natural mineral raw material is exposed to the changes of its properties during exploitation and afterwards processing. Design parameters are also determined for the safety analyses of waste spoil heaps and for the evaluation of the waste stone dust potential use as the backfill material.
+KW  - E1
+KW  - E7
+KW  - E8
+ER  - 
+
+TY  - JOUR
 TI  - Characterization of Pore Distribution in Marble Waste Powder Soil Based on NMR
 AU  - Xiao Zhang
 AU  - Haibo Lyu
@@ -1715,6 +1752,22 @@ JO  - Sustainable civil infrastructures
 DO  - 10.1007/978-3-032-14648-9_45
 UR  - https://doi.org/10.1007/978-3-032-14648-9_45
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Chemical Characterization of Ornamental Stones from Benin: Case Studies of Granite and Marble
+AU  - Bachir Kolade Adedokun Ambelohoun
+AU  - Gbènanto Tankpinou Abdoul Sèmiyou Padonou
+AU  - Gontran Nonhuégnon Guédou
+AU  - Ernesto Cabral Houehanou
+AU  - Chakirou Akanho Toukourou
+PY  - 2026
+JO  - Open Journal of Civil Engineering
+DO  - 10.4236/ojce.2026.164038
+UR  - https://doi.org/10.4236/ojce.2026.164038
+AB  - The potential of ornamental stones in Benin remains relatively poorly documented, particularly with regard to their chemical composition and their potential valorization in construction materials and cladding applications. This study focuses on the chemical characterization of two ornamental stones exploited in Benin: granite from Zangnanado and marble from Abomey. The objective was to determine their bulk chemical composition and to establish a relationship between this composition and their behavior under chemical stresses encountered in cladding applications. Characterization was performed using X-ray fluorescence spectrometry (XRF), following the determination of moisture content and loss on ignition (LOI). The results showed moisture contents of 0.12% for granite and 0.30% for marble, while LOI values were 0.84% and 44.62%, respectively. Chemical analysis revealed that the granite was mainly composed of SiO2 (60.31%) and Al2O3 (15.65%), with an Fe2O3 content of 8.17%. The marble, in contrast, exhibited high contents of CaO (63.80%) and MgO (30.96%), whereas its SiO2 content remained low (5.17%). These results highlight a major difference in chemical composition between the two materials: silica-alumina oxides dominate granite, whereas a high proportion of calcium and magnesium oxides characterizes marble. This compositional contrast helps explain the differences in behavior observed during chemical stressing of granite- and marble-based cladding materials.
+KW  - E7
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -1774,6 +1827,40 @@ JO  - Macromolecular Symposia
 DO  - 10.1002/masy.70443
 UR  - https://doi.org/10.1002/masy.70443
 AB  - ABSTRACT The development of eco‐friendly materials with superior properties is challenge for many researchers. The polymer composites of PLA has certain limitations related to heat resistance, impact strength, etc. This research work is related to use of bio waste fillers to improve properties of PLA. The work carried out consists of walnut shell fine dust powder (WSFP) and white marble fine powder (WMFP) for reinforcement. The PLA polymer is reinforced using fine powder of walnut shell and white marble having blending contribution as 2.5%, 5%, 7.5%, and 10% with respect to PLA matrix individually. Four types of filaments were extruded for each type of filler using a single screw extruder. The testing specimens were printed using commercial 3D printer and tested for hardness (Shore D), melting temperature, elongation, tensile, flexural strength and water absorption. The hardness of PLA decreased for walnut shell filler but improvement in hardness about 10% is observed for white marble powder filler. Slight improvement in melting point for both type of fillers. The tensile strength is improved when walnut shell fine powder added to 7.5% of WSFP while it is declined with addition of white marble fine powder (WMFP). The flexural strength is highest of 90.26 Mpa in PLA blended with 5% WSFP and then decreased with increase in filler content. PLA blended with WSFP and WMFP shows that increase in water absorption from 0.221 to 0.916 % and addition of WMFP caused water absorption up to 0.428 % which is less compared to WSFP.
+KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Comparative Performance of Natural Granite and Artificial Stone Produced from Granite and Glass Waste
+AU  - Thaís Leal da Cruz Silva
+AU  - Elaine Aparecida Santos Carvalho
+AU  - Marcelo Barcellos Reis
+AU  - Gabriela Nunes Sales Barreto
+AU  - Carlos Paulino Agrizzi
+AU  - Elias Rocha Gonçalves Júnior
+AU  - Carlos Maurício Fontes Vieira
+PY  - 2026
+JO  - ACS Omega
+DO  - 10.1021/acsomega.6c10581
+UR  - https://doi.org/10.1021/acsomega.6c10581
+AB  - The incorporation of industrial waste into artificial stone production has become an attractive approach for reducing waste disposal while producing value-added construction materials. This study investigates the physical, thermal, and durability properties of a natural granite (NS) and an artificial stone (AS) produced from granite and glass waste bonded with epoxy resin. The AS exhibited lower apparent porosity (0.28% versus 0.92%) and water absorption (0.13% versus 0.34%) than NS, indicating lower water uptake. In salt crystallization and freeze–thaw tests, AS showed limited mass variation and a lower weakening coefficient after freeze–thaw cycling (12.05% versus 27.43% for NS). Both materials exhibited low mass loss under wetting–drying cycles. Thermal analysis revealed distinct behaviors, with NS showing greater dimensional stability (∼0.3% expansion), while AS exhibited higher expansion (∼1%) and a nonlinear response between 130 and 150 °C, possibly associated with the polymeric matrix. Under UV exposure and natural aging, AS showed more pronounced surface changes, mainly discoloration, whereas NS exhibited less pronounced visible alterations. Chemical resistance tests indicated that both materials exhibited visible surface alterations after exposure to HCl (3% and 18% v/v) and KOH (30 g/L). AS also exhibited lower stain resistance than NS for five of the nine staining agents evaluated. Overall, AS proved to be a potential alternative for selected architectural applications, combining industrial waste valorization with favorable physical properties, although its thermal expansion, UV sensitivity, and stain resistance require consideration.
+KW  - E3
+KW  - E7
+KW  - E8
+KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - Comparative evaluation of granite waste particulate and coir felt reinforced polymer composites based on polyester, epoxy and benzoxazine/epoxy matrices
+AU  - Sakthiprasanth Kannan
+AU  - Elangovan Krishnan
+AU  - Hariharan Arumugam
+AU  - Ravindaran Thangavel
+PY  - 2026
+JO  - Composite Interfaces
+DO  - 10.1080/09276440.2026.2775252
+UR  - https://doi.org/10.1080/09276440.2026.2775252
+AB  - This study investigates the influence of granite fine particulates (GFP) and coir felt reinforcement on the mechanical, thermal and electrical properties of polymer composites prepared using unsaturated polyester, phenalkamine-cured epoxy and benzoxazine/epoxy matrices. Nine composite formulations were developed with particulate, fibrous and hybrid reinforcement configurations. The composites were characterized using Fourier transform infrared spectroscopy, scanning electron microscopy, thermogravimetric analysis, mechanical testing, thermal conductivity measurements and electrical resistance evaluation. Hybrid GFP/coir composites exhibited higher tensile and flexural strengths than their corresponding individually reinforced formulations. Composite 8, which utilizes a phenalkamine‑cured epoxy matrix and hybrid reinforcement, exhibited the highest tensile strength (35 MPa) and flexural strength (57 MPa). However, Composite 9, comprising a benzoxazine/epoxy matrix, displayed the highest impact energy (0.80 J). Variations in particulate structure and fiber surface characteristics were detected using scanning electron microscopy (SEM) and thus helped explain the mechanical responses recorded. The thermal conductivity was found in a range of 0.0913 to 0.1989 W/(m·K), with the epoxy composite reinforced with coir displaying the lowest value. The Granite-composite had high electrical resistance, with the maximum volume resistance being 6.702 × 1013 Ω. Therefore, it is clear from the results that mechanical and physical properties depend on reinforcement arrangement and matrix, showing promise for the utilization of granite waste and coir felt as composite elements.
 KW  - E8
 ER  - 
 
@@ -2474,6 +2561,7 @@ JO  - ANAIS DO XXII CONGRESSO BRASILEIRO DE MECÂNICA DOS SOLOS E ENGENHARIA GEO
 DO  - 10.47094/cobramseg2026.10/45
 UR  - https://doi.org/10.47094/cobramseg2026.10/45
 AB  - This study aimed to evaluate the potential use of ladle furnace slag (LFS) and waste from ornamental rocks processing (WORP) as chemical stabilizing agents for a clayey soil, with a view to their application in pavement structural layers. The experimental program comprised the geotechnical characterization of the materials and the application of a Simplex-Centroid Experimental Design (SCED) to assess the effects on unconfined compressive strength (UCS) in seven experimental mixtures. Descriptive mathematical models relating UCS to the LFS and WORP contents of the mixtures were developed. The results demonstrated that higher LFS contents and lower WORP contents promoted increases in UCS, whereas mixtures with high WORP contents exhibited performance inferior to that of the natural soil. In mixtures containing both residues, the contribution of WORP was limited, with LFS identified as the primary factor responsible for the observed UCS increase. Mixtures composed of 75.2% soil, 12.4% LFS, and 12.4% WORP, as well as those containing 24.2% to 30% LFS added to the soil, achieved UCS values suitable for application in pavement subbase and base layers, demonstrating technical feasibility and environmental potential.
+KW  - E5
 KW  - E7
 KW  - E8
 ER  - 
@@ -3327,6 +3415,7 @@ PY  - 2026
 JO  - Congresso Anual da ABM
 DO  - 10.5151/2594-5327-44216
 UR  - https://doi.org/10.5151/2594-5327-44216
+AB  - PDF | Este trabalho avaliou a viabilidade do uso de Resíduos de Rochas Ornamentais (RRO) na substituição parcial do plástico ABS (0%, 10%, 20% e 30% em massa) para a fabricação de novos filamentos sustentáveis voltados à manufatura aditiva. A metodologia consistiu na caracterização química do rejeito mineral, homogeneização por rota de dissolução química em acetona e posterior extrusão contínua a 220 °C. Os ensaios de fluorescência de raios X (FRX) confirmaram a identidade do resíduo como pó de granito devido aos teores de sílica (64,50%) e alumina (19,69%). A espectroscopia no infravermelho (FTIR) demonstrou que a mistura possui caráter estritamente físico, consolidando o perfil de uma blenda polimérica sem reações químicas, o que preservou a fusibilidade original do ABS para aplicação em impressão 3D. Os ensaios mecânicos comprovaram a viabilidade da substituição, revelando uma janela de oportunidade ecológica entre as condições de 10% e 20% de RRO, cuja queda de resistência à tração foi de apenas 14%. Por fim, a formulação com 30% de resíduo atingiu o limite de empacotamento máximo da carga, resultando em uma transição para o regime de fratura frágil com redução de 60,9% na resistência mecânica.
 ER  - 
 
 TY  - JOUR
@@ -4261,6 +4350,18 @@ AB  - A imagem evidencia o Geossítio Pedra do Navio, situado no município de B
 KW  - E1
 KW  - E5
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Geological and Physicomechanical Assessment of Doğanalan–Körekem Limestones (Bursa, Türkiye) for Dimension Stone and Block Production
+AU  - Taşkın Deniz Yıldız
+AU  - Bektaş Uz
+PY  - 2026
+JO  - Materials
+DO  - 10.3390/ma19235070
+UR  - https://doi.org/10.3390/ma19235070
+AB  - This study reassesses the dimension-stone potential of Doğanalan–Körekem (Bursa, Türkiye) using archival geological and quarry observations, five petrographic specimens, and four individually documented physicomechanical specimens. The theoretical contribution is a three-level appraisal linking petrographic fabric and processing response, intact-rock properties, and quarry-scale block producibility without conflating these distinct evidence scales. The methodological contribution combines specimen-traceability checks, mass-based water-absorption recalculation with rounding bounds, censoring-aware strength analysis, and a four-specimen regional descriptive benchmark. Reported absorption is 0.12–0.19%, porosity 1.1–2.9%, and compressive strength 86.30 to >98.07 MPa. For K-2, the mass-derived absorption is ≈0.0883%, whereas the source reports 0.12%; even the 0.0757–0.1009% interval compatible with 0.1 g mass rounding does not reconcile these values. The four-specimen mean compressive strength is >90.71 MPa, with no exact mean identifiable because K-2 is reported as a lower-bound result. The practical contribution is an evidence-to-decision framework that translates material and processing observations into prioritized laboratory verification, discontinuity mapping, and pilot extraction records. Comparison with four published Akçapınar–Kazanpınar specimens supplies a regional descriptive benchmark. Together, the findings provide a reproducible route from historical measurements to targeted dimension-stone appraisal, while distinguishing screening evidence from a validated commercial block-yield estimate.
+KW  - E1
 ER  - 
 
 TY  - JOUR
@@ -5310,6 +5411,26 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Magnetic Composites of Ni-Zn Ferrite and Ornamental Rock Waste: Microstructural and Textural Engineering for Sustainable Biodiesel Production
+AU  - Joyce Salviano Barros de Figueiredo
+AU  - Helder de Lucena Pereira
+AU  - Carlos Bruno Barreto Luna
+AU  - Eduardo da Silva Barbosa Ferreira
+AU  - Elvia Leal
+AU  - Jefersson  Oliveira Silva
+AU  - Herbet Bezerra Sales
+AU  - Adriano Lima da Silva
+AU  - I. M. G. Santos
+AU  - Ana Cristina Figueiredo de Melo Costa
+PY  - 2026
+JO  - Sustainable Chemistry
+DO  - 10.3390/suschem7040071
+UR  - https://doi.org/10.3390/suschem7040071
+AB  - This study introduces a single-step preparation approach to obtain a magnetic catalytic composite by integrating ornamental rock waste (ORW) with Ni0.5Zn0.5Fe2O4 ferrite (NZF, 50/50 wt%) through high-energy ball milling, without subsequent calcination or impregnation. To date, no study has reported the integration of ornamental rock waste with Ni–Zn ferrite through high-energy ball milling for biodiesel production. The composite was characterized using XRD, FTIR, SEM/EDS, BET/BJH, XPS, and magnetic measurements. Elemental mapping indicated homogeneous ferrite distribution within the mineral matrix, while XPS confirmed Fe, Ni, and Zn at the composite surface. The composite exhibited a specific surface area of 56.26 m2 g−1, compared with 28.33 m2 g−1 for ORW, and a saturation magnetization of 9.97 emu g−1. FAEE conversion reached 65.42% for ORW/NZF, exceeding that of NZF (40.55%) and ORW (9.30%). Upon reuse, FAEE conversion decreased to approximately 35%, although XRD indicated preservation of the crystalline structure. These findings demonstrate the potential of high-energy ball milling to valorize ornamental rock waste into a magnetically recoverable catalyst for sustainable biodiesel production.
+KW  - E8
+ER  - 
+
+TY  - JOUR
 TI  - Mapping the Research Landscape of Sustainable Cementitious Bricks Incorporating Waste of stone mines: A Bibliometric and Performance-Based Review
 AU  - Ashish Shrimali
 AU  - Priyanka Pandey
@@ -6216,6 +6337,19 @@ AB  - The Ornamental Stone Industry (OSI), an important economic sector in Brazi
 KW  - E6
 KW  - E7
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Otimização de Corte de Pedra Natural com Deteção de Fraturas: Uma Pipeline de Aprendizagem Profunda desde Radar de Penetração até Planos de Corte Aprendidos por Reforço
+AU  - André Miguel Santos Ferreira
+PY  - 2026
+JO  - Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)
+UR  - https://hdl.handle.net/10316/124469
+AB  - Dimension stone is still largely cut by eye. A block's internal fractures are invisible from the exterior, so an operator commits saw lines without fully knowing what the inside looks like, and a blade that opens a hidden crack turns a workable slab into scrap. Most of every quarried block is lost this way, through manual and hazardous work that no closed-form optimizer resolves, because the faults are stochastic and the cutter's judgment is tacit. This thesis builds an end-to-end system that sees inside the stone and plans the cuts around what it finds. A custom-built 3D convolutional network reconstructs the internal fracture volume from \gls{gpr}. Labeled volumetric radar data does not exist at scale, to the best of our knowledge, so the network is trained on a synthetic dataset generated by simulating radar over procedurally fractured stone, reproducing extreme class imbalance ($412{:}1$). A reinforcement learning agent then plans the cut sequence on the predicted fracture map, formulated as a \gls{mdp} and trained with \gls{ppo}. Since raw recovery is not all an operator weighs, the agent's plans are aligned to expert priors through a preference reward model, labeled by an \gls{ai} annotator and validated against a human (Cohen's $\kappa = 0.617$), applied as training-free best-of-$k$ re-ranking. The result is more sensible, industry-aligned layouts at no cost in yield. On a held-out synthetic benchmark the deployed system recovers $86.3\%$ of demanded stone volume, beating greedy and random cutting heuristics by $40.5\times$ and $23.9\times$ and exceeding a beam-search reference by $85\%$. A compound yield-lossanalysis separates the two error sources and shows the segmentation stage is already near-saturated for cutting: a perfect fracture map would add only $0.047$ in yield, and the residual gap is dominated by geometric packing limits rather than sensing. Segmentation earns its place not by raising yield but by keeping fractured blocks out of the delivered product, removing over a cubic meter of defective stone that a blind cutter could ship. The outcome is a pipeline that recovers most of the demanded stone volume while respecting the soundness and orientation rules a human cutter would apply.
+KW  - E1
+KW  - E2
+KW  - E9
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -7448,6 +7582,26 @@ KW  - E8
 ER  - 
 
 TY  - JOUR
+TI  - Rochas sieníticas presentes em Mato Grosso como potenciais fontes de fertilizantes potássicos
+AU  - Ronaldo Pierosan
+AU  - Eder de Souza Martins
+AU  - Henrique Rodrigues dos Santos
+AU  - Igor Mitio Maekawa
+PY  - 2026
+JO  - Geologia USP. Série Científica
+DO  - 10.11606/issn.2316-9095.v26-241579
+UR  - https://doi.org/10.11606/issn.2316-9095.v26-241579
+AB  -  Agrominerais silicáticos são obtidos de rochas silicáticas e podem ser registrados como Produto Novo no Ministério da Agricultura, Pecuária e Abastecimento. Diante da elevada importação de potássio pelo Brasil e da demanda concentrada em Mato Grosso investigou‑se o potencial de sienitos e traquitos como fonte alternativa de K2O para a agricultura e para a indústria de fertilizantes. Foram realizadas coletas de campo nas unidades Alcalinas Rio Cristalino, Alcalinas Canamã e Grupo Colíder, no centro‑sul do Cráton Amazônico, seguidas de análises petrográficas e geoquímicas. As rochas são dominadas por feldspatos alcalinos, possuem teores de SiO2 ≈ 61 – 69% e de K2O entre ~4,8% e 7,6%. CaO, MgO e P2O5 são baixos, a soma de bases (CaO+MgO+K2O) é maior no Grupo Colíder. Micronutrientes como Si e Fe são abundantes, Mn é relevante em várias amostras, e teores de metais potencialmente tóxicos como Pb, As, Cd e Hg estão abaixo dos limites máximos permitidos pela legislação. A análise petrográfica apresenta pertitas, maclas, fraturamento e elevada rugosidade em traquitos, feições que favorecem a alterabilidade dos feldspatos. Embora feldspatos alcalinos liberem K lentamente, defeitos intracristalinos, características vulcânicas dos traquitos e tratamentos de minério por meio da pulverização, ação de ácidos orgânicos, processos hidrotermais ou químicos, podem aumentar a disponibilização de K, tornando essas rochas promissoras como FSi ou fonte industrial de potássio. Conclui‑se que as ocorrências estudadas apresentam potencial técnico e baixo risco ambiental imediato, mas a viabilidade agronômica e econômica exige ensaios específicos, especialmente de incubação em solos, casa de vegetação e campo com diferentes granulometrias e doses, além de investigação de rotas de beneficiamento e avaliações de custo‑benefício frente às fontes convencionais. 
+KW  - E1
+KW  - E6
+KW  - E7
+KW  - E8
+KW  - E9
+KW  - E10
+KW  - E11
+ER  - 
+
+TY  - JOUR
 TI  - Role of Reactive Silica Addition in Enhancing Geopolymerization Efficiency and Strength Development of Calcined Granite Waste
 AU  - Yang Liu
 AU  - Cao Bi
@@ -7656,6 +7810,20 @@ KW  - E7
 KW  - E8
 KW  - E9
 KW  - E10
+ER  - 
+
+TY  - JOUR
+TI  - Silicosis Among Artificial Stone Fabrication Workers: A New Face of an Old Threat
+AU  - Fatıma Betül Topcu
+AU  - Fatma Bozdağ
+AU  - Volkan Medeni
+AU  - Sultan Pınar Çetintepe
+AU  - Duygu Seyhan Erdoğan
+AU  - Mustafa Necmi İlhan
+PY  - 2026
+JO  - Gazi University - AVESIS
+UR  - https://avesis.gazi.edu.tr/publication/details/fbd03499-340d-4404-8eec-ee14cd990c29/oai
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -7873,6 +8041,7 @@ PY  - 2026
 JO  - ASTM Standards
 DO  - 10.1520/c0568_c0568m-22r26
 UR  - https://doi.org/10.1520/c0568_c0568m-22r26
+AB  - This specification covers the material characteristics, physical requirements, and sampling method appropriate to the selection of limestone dimension stone for general building and structural purposes. Dimension limestone shall include stone that is sawed, cut, split, or otherwise finished or shaped and shall specifically exclude molded, cast, or otherwise artificially aggregated units of composed fragments, and also crushed and broken stone. The stones shall be classified into three categories (low-density, medium-density, and high-density) according to their densities in approximate ranges. The physical property requirements to which limestone shall adhere to are absorption by weight, density, compressive strength, modulus or rupture, and abrasion resistance.
 ER  - 
 
 TY  - JOUR
@@ -7882,6 +8051,7 @@ PY  - 2026
 JO  - ASTM Standards
 DO  - 10.1520/c0616_c0616m-22r26
 UR  - https://doi.org/10.1520/c0616_c0616m-22r26
+AB  - This specification covers the material characteristics, physical requirements, and sampling method appropriate to the selection of quartz-based dimension stone for general building and structural purposes. Quartz-based dimension stone shall include stone that is sawed, cut, split, or otherwise finished or shaped, and shall specifically exclude molded, cast, or otherwise artificially aggregated units composed of fragments, and also crushed and broken stone. Quartz stones covered here shall be classified according to the free silica content, as follows: sandstone (I); quartzitic sandstone (II); and quartzite (III) The physical property requirements to which quartz-based stones shall adhere to are absorption by weight, density, compressive strength, modulus of rupture, and abrasion resistance.
 ER  - 
 
 TY  - JOUR
@@ -7891,6 +8061,7 @@ PY  - 2026
 JO  - ASTM Standards
 DO  - 10.1520/c0629_c0629m-22r26
 UR  - https://doi.org/10.1520/c0629_c0629m-22r26
+AB  - This specification covers the material characteristics, physical requirements, and sampling method appropriate to the selection of slate dimension stone for general building and structural purposes. Dimension slate shall include stone that is sawed, cut, split, or otherwise finished or shaped, and shall specifically exclude molded, cast, or otherwise artificially aggregated units composed of fragments, and also crushed and broken stone. It specifically excludes roofing slate and slate for industrial uses. Slates shall be selected for either exterior or interior use. The physical property requirements to which slate stones shall adhere to are absorption, abrasion resistance, acid resistance, and modulus of rupture (across grain and along grain).
 ER  - 
 
 TY  - JOUR
@@ -11264,7 +11435,9 @@ JO  - ResearchOnline
 UR  - https://researchonline.gcu.ac.uk/en/publications/1867cc05-f2c1-4401-88fa-56cf4c746ae0
 AB  - China’s dimension stone industry, vital for construction and global trade, faces resource inefficiency, pollution, and technological lag. With a 2060 carbon neutrality target, generative AI offers potential for sustainable transformation through optimized processes and waste reduction. This paper assesses SME readiness in China’s dimension stone industry for generative AI adoption, across technological, economic, and regulatory dimensions, highlighting SME barriers and proposing a mixed-method study to develop a tailored framework.
 KW  - E6
+KW  - E7
 KW  - E8
+KW  - E10
 KW  - E11
 ER  - 
 
@@ -17036,6 +17209,18 @@ KW  - E8
 ER  - 
 
 TY  - JOUR
+TI  - Modelling of an Underground Quarry of Dimension Stone: the Possibility of Expanding the Excavation
+AU  - Tanja Mališ
+AU  - Antonia Jaguljnjak Lazarević
+AU  - Petar Hrženjak
+PY  - 2025
+JO  - CROSBI - Croatian Scientific Bibliography (CroRIS)
+UR  - https://www.croris.hr/crosbi/publikacija/resolve/croris/903912
+AB  - This study investigates the stability of underground room and pillar mining in the “Kanfanar” quarry in Croatia using numerical modelling. Building on previous research, the SAP2000 model simulates post-exploitation conditions with five defined rock layers. The highest compressive stresses were observed at pillar edges, while tensile stresses appeared along excavation boundaries. Removing the rock layer reduced roof stresses and displacements, though further testing is needed due to the weak nature of the remaining rock. Although pillar stresses decreased, the 70% increase in pillar height necessitates further evaluation of load-bearing capacity.
+KW  - E1
+ER  - 
+
+TY  - JOUR
 TI  - Modelling silicosis in macrophages and precision-cut lung slices (PCLS) informed by analysis of bronchoalveolar lavage (BAL) from artificial-stone workers
 AU  - Claudia Sim
 AU  - Aidan Carroll
@@ -19552,6 +19737,15 @@ KW  - E9
 ER  - 
 
 TY  - JOUR
+TI  - Silicosis in Workers of Engineered Stone Manufacturing: Findings From a Crosssectional Study and Bibliometric Analysis
+AU  - Canan Demir
+PY  - 2025
+JO  - Dokuz Eylül University - AVESIS
+UR  - https://avesis.deu.edu.tr/publication/details/c5b51655-6911-4cc3-99f1-9bb5ae14779a/oai
+KW  - E9
+ER  - 
+
+TY  - JOUR
 TI  - Silicosis: A Chronic Work-related Lung Disease
 AU  - Jane C. Fazio
 AU  - Amy Heinzerling
@@ -20856,6 +21050,19 @@ KW  - E8
 ER  - 
 
 TY  - JOUR
+TI  - The marble waste at the early medieval construction site of the Dubrovnik cathedral (Croatia). Innovation in the recycling practice?
+AU  - Maja Zeman
+AU  - Suzana Damiani
+PY  - 2025
+JO  - CROSBI - Croatian Scientific Bibliography (CroRIS)
+UR  - https://www.croris.hr/crosbi/publikacija/resolve/croris/901239
+AB  - During the archaeological research of the oldest church in the underground of Dubrovnik Cathedral, in the 1980s, a large quantity of offcuts of various kinds of ancient marble was found. The offcuts took up a wider surface in the lower layers of the church, including the area of the dome-crossing and the church nave. The researchers considered the findings to be only the remains of stone masonry activities from the time of furnishing the church in the early Middle Ages. However, through a more detailed reading of the unpublished notes, we found that the “layer of marble offcuts” was laid on a fill of red loamy soil and fine-grained sand, which still occupies the entire surface of the investigated church. Although these findings would indicate the customary bedding of load-bearing elements, our attention was drawn by the fact that the masons decided to use marble offcuts instead of pebbles or gravel. Namely, as revealed by contemporary research in the field of utilization of marble waste in the construction sector, if used in the load-bearing layer, marble cuttings could increase not only the compressive strength, but primarily the flexural strength. We consider this notion relevant since Dubrovnik is situated in the earthquake fault area. In addition, our research has shown that the oldest church was preceded by an earlier, late antique complex that at one time possibly underwent demolition, followed by extensive material recycling. The church itself has gone through several adaptations, with a significant reconstruction dated to the 9th–10th centuries, when vaults and a dome were introduced. Such an intervention required strong pillars at the intersection of the dome and in the nave. Therefore, questions arise whether the early medieval builders advisedly introduced marble offcuts into the bedding of loamy soil and sand in order to obtain better resistance to the thrust of the dome and vaults, at the same time to achieve seismic reinforcement of the building; and whether this was already a known and proven practice or an innovative solution, driven by the need to recycle marble waste at the construction site. Additionally, highlighting some similar findings from the wider area of the eastern Adriatic and the Mediterranean, the intention is to open a discussion on a topic that would contribute to the research of ancient marble recycling methods and innovations in construction technologies in the past.
+KW  - E7
+KW  - E8
+KW  - E11
+ER  - 
+
+TY  - JOUR
 TI  - The regression analysis and determination of mechanical and physical properties on geopolymer composites under thermal and water curing
 AU  - Özlem Çavdar
 AU  - Hülya Temizer
@@ -21166,6 +21373,7 @@ PY  - 2025
 JO  - Anais do Congresso Internacional de Engenharia Mecânica e Industrial
 DO  - 10.29327/27644294.1240945
 UR  - https://doi.org/10.29327/27644294.1240945
+AB  - A indústria da construção civil é um setor em constante evolução, tendo muita importância no desenvolvimento econômico, sendo uma das principais áreas consumidoras dos recursos naturais e com grande potencial para o reaproveitamento de resíduos na produção de materiais, como por exemplo, o aproveitamento dos resíduos da mineração. Assim, o propósito deste estudo foi analisar as propriedades físicas e mecânicas do concreto quando o agregado miúdo é parcialmente substituído pelo resíduo de rochas ornamentais. Para avaliar essas propriedades, a substituição foi feita em proporções de 25%, 50% e 75%. Inicialmente, os materiais foram caracterizados para a dosagem ideal do concreto. Em seguida, moldaram-se corpos de prova cilíndricos com dimensões de 10 cm x 20 cm. As análises das propriedades do concreto no estado endurecido, nas diferentes formulações, foram realizadas por meio de ensaios de resistência à compressão após 7 e 28 dias de cura, e ensaio de absorção de água. Após a conclusão dos experimentos laboratoriais, constatou-se que as composições químicas do resíduo com os demais materiais presentes no concreto são compatíveis. Além disso, nos ensaios de resistência à compressão, as composições de 25% e 50% demonstraram uma resistência superior após a cura de 28 dias.
 KW  - E8
 ER  - 
 
