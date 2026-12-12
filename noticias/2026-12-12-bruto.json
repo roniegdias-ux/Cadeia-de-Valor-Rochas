@@ -1,0 +1,336 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-12T02:28:02.771326+00:00",
+  "janela_inicio": "2026-12-05T02:28:02.771326+00:00",
+  "fontes_tentadas": 19,
+  "fontes_com_erro": 1,
+  "itens_na_janela_dedup": 4,
+  "itens_novos": 1,
+  "descartados_filtro": 19,
+  "degradada": false
+ },
+ "log": [
+  {
+   "fonte": "Revista Minérios & Minerales",
+   "url": "https://revistaminerios.com.br/feed/",
+   "http": 0,
+   "tentativas": 4,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": "URLError: <urlopen error timed out>"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "url": "https://news.google.com/rss/search?q=%22rochas+ornamentais%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 16,
+   "na_janela": 7,
+   "relevantes": 2,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"setor de rochas\"",
+   "url": "https://news.google.com/rss/search?q=%22setor+de+rochas%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 3,
+   "relevantes": 2,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 9,
+   "na_janela": 4,
+   "relevantes": 2,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] quartzito exportação",
+   "url": "https://news.google.com/rss/search?q=quartzito+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 2,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Centrorochas",
+   "url": "https://news.google.com/rss/search?q=Centrorochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 7,
+   "na_janela": 2,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Abirochas",
+   "url": "https://news.google.com/rss/search?q=Abirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "url": "https://news.google.com/rss/search?q=%22m%C3%A1rmore+e+granito%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 8,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Sindirochas",
+   "url": "https://news.google.com/rss/search?q=Sindirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Vitória Stone Fair\"",
+   "url": "https://news.google.com/rss/search?q=%22Vit%C3%B3ria+Stone+Fair%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"pedras naturais\" exportação",
+   "url": "https://news.google.com/rss/search?q=%22pedras+naturais%22+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] rochas tarifa Estados Unidos granito",
+   "url": "https://news.google.com/rss/search?q=rochas+tarifa+Estados+Unidos+granito+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+granite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 1,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian quartzite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"dimension stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22dimension+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22natural+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[it] marmo granito Brasile",
+   "url": "https://news.google.com/rss/search?q=marmo+granito+Brasile+when%3A30d&hl=it&gl=IT&ceid=IT:it",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[es] \"rocas ornamentales\" Brasil",
+   "url": "https://news.google.com/rss/search?q=%22rocas+ornamentales%22+Brasil+when%3A30d&hl=es-419&gl=AR&ceid=AR:es-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 10,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  }
+ ],
+ "itens": [
+  {
+   "titulo": "Rochas naturais chegam à final do Prêmio ApexBrasil - ES Brasil",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXRXdVRhUXhwNENiUmhVcDJMcm1hNnpJM3VaaDlUWC1uRmt4Tlg5S1g4dFprdEpJQU4zcUVNVjFIdWxGOGFyUkdEeGcxUXphOXJ0QXdaVmFycHFsQkZSdUNNUG9STkJHcDVYcGNSSU5HcFdLbFRnRjNOYVpybHhOZQ?oc=5",
+   "publicado": "2026-12-12T01:30:00+00:00",
+   "resumo": "Rochas naturais chegam à final do Prêmio ApexBrasil &nbsp;&nbsp; ES Brasil",
+   "veiculo": "ES Brasil",
+   "relevancia": "forte:rochas naturais",
+   "elos_pre": [],
+   "chave": "rochas naturais chegam a final do premio apexbrasil",
+   "fontes": [
+    "GN[pt] \"setor de rochas\"",
+    "GN[pt] Centrorochas"
+   ]
+  }
+ ],
+ "descartados_filtro": [
+  {
+   "fonte": "GN[pt] quartzito exportação",
+   "titulo": "Sudene registra US$ 25,7 bilhões nas exportações de janeiro a novembro do Nordeste - Folha de Pernambuco",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjhPcmsweG16OTlOVGRVS2tPNFQ4WkRNYzJBUUN2SWNyMndvaVYycloyODhFbmpISXVWOU1mWXNLSE1YUUFHMzhMdzI5YzJPeXlrRHlIWGlyblJyNlphX09PcHluSjdCWGJtN2VqTDlRSF9FdmxqSURiZmNpbW5DYS1xSW8zMjF1T0U5OGVKSk4zOW5Nd2ZkbkVTQ2Nsd0hwU2psVnpPTjhaaHZseDBJVzhR0gG2AUFVX3lxTE1WdEUtNVBOeTVXbnBMaHI0SXdxaFFyc1MzUnJ5NjBaWS1tRUtSZ0F0aG5hZWtabFM4TDI2cTFhTHc0Uno3SVZ5VU40WVFtaDY1ZlZBdzhDcG1PVHdRTEpRSjBIaGphMm55dEJaZnhQOUJyQXRnVm1FUzE2UFROYndxYkpCYzJOMERudmdOS0V6b2h4cHRlMHJfQ201VVdrZmloQ0RhTDNkYnA4Z2J3SUo2RXVPMWZB?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Da pedra, oportunidade: o que a Rochativa ensina ao Espírito Santo - Montanhas Capixabas",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzl3RTJOdzlveWV3U3N6blNmelJ3VVJfYWtJT09PbDFXSnozSmhXQjJVUVhkRmFqcWpMeEkwUWtUU0tMRmg5N2k3OXIzODRyY3lLNERYd21RWlo1ZEJ3TmkxTUFJdkMxLTM2NURTS2N3cVI5U3otT0UzcjBCS0RPNVFoTzBod0RqX0lDaTNqbjJ5UmNrTWJhcXlWZWZjNmtZNzFLRU1B?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Vitória amplia exportações em 20,8% e atrai novos negócios - Comex do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlNSTzVYb21IbGZEUS1zRUhfWFltd3Y4V0xGUXFRQzZuQTY0b25zeGNVN2FrZ21tSjVfWU5UbVF5d3RXeDRibW9xT1FSMHVpYzBKS0VWbkhTX1AxVzlNZy1ETXFMNEhELUUtb0ZfOWxJYVNmS2pLNHdNYjh4U2Z3ZFVSckZrd1ByMTkw?oc=5"
+  },
+  {
+   "fonte": "GN[pt] Centrorochas",
+   "titulo": "Reforma Tributária acende alerta na indústria do Espírito Santo - ES Hoje",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ZFTjVPZE1Xams2N1FqMlA1cVB2bGxid0JhN2lQQkUwLTd1RkluMFBBVy0ybWNlT3ZUY0t0TmgzLTE0VWN1VjYyNm42MklxYkdNOWdaUjB3VXhhdmZEWi1zS2VaVXhnREVZVDRkZl9zZ3Flb1ZYdUxWRHVZQXZyUGN6UU1xM1phX2o0ZnlxZS1JdXpCeE55SjBUOElRaFVpRHFLSnFB?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Lapidários valorizam riquezas minerais e impulsionam a economia da Bahia - ba.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSzJvZEx1OGJ6aE9oNm5DMlJYSHNNa1NNeGlrZ0loT3F5WGJXZnI5Z3FfNHR2Wl9oaDVVWHdGUE1jV0t4UTVjWmR2Q09QenNBd3NLMXhJZ0F2RVFiUmhHbEpOQk10WDdUQWw4QUQ1SUs0SmNpclVxd1Y3cmpkcngwbm45VXZtZi1RdU5WUUNEQmpzSXN6MmlsRDJoRG5ibnpGc2JkOVYtT29MT2JlcU4yUkJ5Vi0wbnAzV3BGWGFKdEM1TlRWTVE?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "COMUNICADO – MONOLITICA DESIGN LTDA - A Notícia do Caparaó",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEhRN1lZWGJuOVJhZlY1Ni1TaFlFZjBJUDdzRTFiY09YbjZ3elAxaFF5dl9ka2N5MXlQbThjeUpJVENjWGQteUpWNHNyV2tiZnkxZnpPU3lqalpqMW9PeXpBSmFtLURmWWdOTG5JMjhITFR2ZUdDLWt3RzdMNFZHWg?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Vitória (ES) cresce 21% nas exportações e atrai empresas de logística internacional - bra1.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZHFmWDgxendQZ2JsakxJNDhTN0VOaTNHMEk5WEJSb1RHQS1QdHZrZU9WVTE4ZG5XTzlxWlBvMHl6cjJOWVFrdXpVakl3VVJTdU1Fa0dNbUY1dW9aTEY4TmphRkV1cWNrSHdzZ1EtaFdXZmNuMDFQMzRTTWFJQUdZbENLZmlKUW83S3lESUVWTXo5OHZMOWFVMEhPVHNoS1k4aFVDRVpzeVZZUndZQzd5Q0lJWHdEUEpseUVZeFJPcGR1RDlX?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "titulo": "This Arizona Desert Home Boasts a Luxury Wine Cellar in a Converted Water Tank - Mansion Global",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejJUR2JxdnNHQlE2bDZvWk9sX3Q0NHhvTWgyWGE2M0lsMU9tX1B0UUlsU2RfMmNfQk1CazdSbXpURThsVGc0LUNxZUZJUkR0TTA0dG0xT2IyaUw1b3JHeWNEeldYTHFINDYtYXBrRW02eWt2REptMExUU05pTGVmbWw1WDItbUJaQnNDRllmY3YtNGpucWE1TFBxVnhIUHlxdm9ibGpIclRQLVdXUTNyUzVQUTQzbVhJeFllZ25sNmhndUkw0gHKAUFVX3lxTE8xUG44WHhEZEdJY2p3NjlWczFrd2RCMzE1ektwRUxULTBsVVptdXk2ZTFSVEJ4dHVIcEljYnMxNHA5dzU3ZXllem5hTXFLVll1b0hDOF9XT19UUXVzd1RFTENjX1lOdVpJQUpwNGFPYV9DZ3QtOXAxM0NHaUJHRXJaWXltQkdqYkkwQTdTRVJKTWNYcW0tWDJmOHhyWmVncFVtdWRzZFdJS3dFa1RWN25va1JKZ1ZuYm96NU5yU1QxUzZ4NXZtSkpHYnc?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Câmara de Cachoeiro aprova projeto que permite associar marcas a eventos e espaços públicos - Jornal Espírito Santo Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRjdwMmVyU0VIc2o4UUpEWWhZV0hnVlpfNTZhNThTekMtbVk4OVU3VGZIOEdDVlVMSGpfRTR6ZjNFelk4QzBMTW1FQzBIVTB6cVlyLV8wOElyMW1GeHNZby00QTNjQlVOcG5zZy1rbDdvb1pOc3UzcC1qME1MVXdXYmJVZlZwTFJaY3FiZUhTdkh5TXplVmJCbVEwLS1JcTZtQjFQNUNZWVpYRnAwZi00T0VfME9VM3B1LWlTcGc0WTlHMTdRb21BZA?oc=5"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "A geração que mudou de canal: o que a crise da audiência revela sobre liberdade e mercado",
+   "link": "https://www.folhavitoria.com.br/esportes/a-geracao-que-mudou-de-canal-o-que-a-crise-da-audiencia-revela-sobre-liberdade-e-mercado/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Vai ter ônibus neste sábado? Veja o que esperar após decisão da Justiça sobre a greve",
+   "link": "https://www.folhavitoria.com.br/cotidiano/vai-ter-onibus-neste-sabado-veja-o-que-esperar-apos-decisao-da-justica-sobre-a-greve/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Congresso promulga emenda com novas regras de ajuste fiscal",
+   "link": "https://www.folhavitoria.com.br/politica/congresso-promulga-emenda-com-novas-regras-de-ajuste-fiscal/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Gastronomia e shows gratuitos movimentam festival em frente à Igreja dos Reis Magos",
+   "link": "https://www.folhavitoria.com.br/gastronomia/gastronomia-e-shows-gratuitos-movimentam-festival-em-frente-a-igreja-dos-reis-magos/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Suspeito de envolvimento em morte de fisioterapeuta estava escondido na casa de pai de santo",
+   "link": "https://www.folhavitoria.com.br/policia/suspeito-de-envolvimento-em-morte-de-fisioterapeuta-estava-escondido-na-casa-de-pai-de-santo/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Greve de ônibus é encerrada pela Justiça e rodoviários afirmam que vão cumprir decisão",
+   "link": "https://www.folhavitoria.com.br/cotidiano/greve-de-onibus-e-encerrada-pela-justica-e-rodoviarios-afirmam-que-vao-cumprir-decisao/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "“Estamos tristes”: Sindirodoviários encerra greve, mas diz que vai recorrer da jornada",
+   "link": "https://www.folhavitoria.com.br/cotidiano/estamos-tristes-sindirodoviarios-encerra-greve-mas-diz-que-vai-recorrer-de-decisao-sobre-jornada/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Justiça define jornada de trabalho dos rodoviários; veja como fica",
+   "link": "https://www.folhavitoria.com.br/cotidiano/justica-define-jornada-de-trabalho-dos-rodoviarios-veja-como-fica/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Justiça considera greve do Transcol abusiva e fixa multa de R$ 150 mil; entenda a decisão",
+   "link": "https://www.folhavitoria.com.br/cotidiano/justica-considera-greve-do-transcol-abusiva-e-fixa-multa-de-r-150-mil-entenda-a-decisao/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Com orações, lágrimas e aplausos, padre Paulo é sepultado em Vila Velha",
+   "link": "https://www.folhavitoria.com.br/cotidiano/com-oracoes-lagrimas-e-aplausos-padre-paulo-e-sepultado-em-vila-velha/"
+  }
+ ]
+}
