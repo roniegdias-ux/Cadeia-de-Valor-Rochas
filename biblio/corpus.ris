@@ -12,6 +12,17 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - **A Concise Guide to Gem and Jade Identification: Subtle Observations and Practical Experience Summary**
+AU  - Xianchang Luo
+PY  - 2026
+JO  - Zenodo (CERN European Organization for Nuclear Research)
+DO  - 10.5281/zenodo.24922303
+UR  - https://doi.org/10.5281/zenodo.24922303
+AB  - This monograph is based on the author’s more than 30 years of experience in mineral, rock, gem and jade identification. It follows the practical tradition of gem identification rooted in Chinese geological practice and complies with current national standards for gems and jades. Targeted at gem practitioners and enthusiasts, the book clarifies the conceptual distinctions among gemstones, jade, jadeite and ornamental stones. Centering on two core themes, authenticity identification and market valuation, it presents non-destructive identification workflows that combine visual observation with routine instrumental testing, and provides diagnostic features for rapid identification of gem species. It focuses on identification essentials for mainstream commercial gems and jades, balances empirical judgment and instrumental evidence, and emphasizes the value of hands-on observation of specimens. This work serves as a practical reference for frontline identification and gemstone selection in the market. It is archived for open access and timestamping, without an official ISBN.
+KW  - E1
+ER  - 
+
+TY  - JOUR
 TI  - 15th-18th C Graffiti, Chateau de la Roche-Guyon
 AU  - GlobalDigitalHeritage
 PY  - 2026
@@ -1568,6 +1579,9 @@ DO  - 10.11606/t.14.2026.tde-31082026-140947
 UR  - https://doi.org/10.11606/t.14.2026.tde-31082026-140947
 AB  - Rock extraction for construction and ornamental purposes requires evaluation methods capable of predicting block quality, minimizing waste generation, and promoting greater sustainability in mining activities. The prior identification of internal structures, altered zones, and discontinuities is essential for estimating the value of a block before processing or export. Methods widely used at the quarry-face scale, such as seismic refraction, are not directly applicable to blocks of variable dimensions, since the existence of a refracting horizon is not guaranteed. In addition, tomographic approaches and analyses based exclusively on travel times may present limited resolution for small-scale features, partly due to finite-frequency effects such as \\emph{wavefront healing}. In this work, non-destructive evaluation methodologies based on waveform analysis were developed as a complement to traditional ultrasonic pulse velocity tests, integrating the Wavefront Transmission Test (WTT), the Wavefront Symmetry Test (WST), and numerical modeling with Full Waveform Inversion (FWI). Numerical simulations and experimental tests in quarries demonstrated that waveform-based evaluations, such as the WTT, are sensitive to subtle internal changes that may remain undetected by visual inspection or by analyses restricted to the travel time of transmitted waves. The WST, in turn, provides spatial meaning, at the bench scale, to properties measured at discrete points, delimiting regions where wavefield symmetry is preserved and highlighting zones of probable structural degradation. At the bench scale, however, its interpretation remains predominantly qualitative and dependent on local reference conditions. Exclusively numerical simulations using FWI proved promising for the identification and characterization of internal structures, even with a reduced source-receiver configuration, reinforcing the potential of the technique as an interpretation tool. FWI was not validated with experimental data in this study. In block tests using the WTT, waveform analysis showed greater sensitivity than Ultrasonic Pulse Velocity (UPV) for discriminating internal heterogeneities. A correlation index was proposed to quantify the invariance of the transmitted pulse waveform. In the coaxial arrangement, the block considered homogeneous presented correlation values between 0.83 and 0.88, whereas the block with few fractures presented values between 0.45 and 0.92, and the most highly fractured block showed correlations below 0.55, with some paths close to 0.20. In the non-coaxial arrangement, the homogeneous block presented correlation values between 0.76 and 0.90, whereas the block with few fractures presented values between 0.08 and 0.89. In this arrangement, the greater dispersion of the correlation coefficients made the heterogeneity of the fractured block more evident in comparison with the homogeneous block. These results show that the correlation coefficients depend on the acqui
 KW  - E1
+KW  - E6
+KW  - E7
+KW  - E8
 KW  - E11
 ER  - 
 
@@ -1814,6 +1828,21 @@ JO  - Crystals
 DO  - 10.3390/cryst16010042
 UR  - https://doi.org/10.3390/cryst16010042
 AB  - Blue calcite mineral formations occurring within Paleozoic marbles of Central Anatolia have been investigated in terms of their mineralogical and geochemical characteristics, as well as their potential for use as ornamental stones or decorative objects. XRD analyses of samples with different color tones (white, grayish-blue, and blue) revealed that the white sample contains only calcite, the grayish-blue samples include calcite and dolomite, while the blue sample contains calcite and quartz. XRF and ICP-MS analyses indicate a marked enrichment of trace elements such as Fe, Cr, and Ni in the blue sample, and Mn and Fe in the grayish-blue samples, suggesting these elements may influence the observed color variations. The presence of dolomite in grayish-blue samples and quartz in the blue sample corresponds to elevated MgO and SiO2 contents, respectively. Based on their distinct colors, textures, transparency, and other aesthetic properties, the grayish-blue and blue marbles show significant potential for use as decorative stones or ornamental objects.
+ER  - 
+
+TY  - JOUR
+TI  - Combined Effect of Granite Waste Powder and Recycled Tire Steel Fibers on the Shear Behavior of Sustainable RC Beams
+AU  - Mohamed Khaled Ahmed
+AU  - Wael M. Montaser
+AU  - Amr H. Riad
+AU  - Ahmed M Said
+PY  - 2026
+JO  - Journal of Engineering Research - Egypt/Journal of Engineering Research
+DO  - 10.21608/jer.2026.548254.1257
+UR  - https://doi.org/10.21608/jer.2026.548254.1257
+AB  - Natural river sand is being depleted and discarded tires keep accumulating. Granite waste powder (GP), used in place of part of the sand, and tire-derived steel fibers (TDF), used as discrete reinforcement, have mostly been studied separately, and their combined effect on the shear behavior of reinforced concrete (RC) beams is not known. In this study, GP replaced 10% and 15% of the sand by weight, and TDF were added at 0.75% and 1.5% by volume, separately and together. Seven RC beams, one per mix, were tested under four-point loading at a shear span-to-depth ratio (a/d) of 3.8, and three cubes and six cylinders per mix were tested after 28 days of curing. The 10% GP mix raised the cube strength by 10.2%, against 2.5% for 15% GP, so 10% was taken as the better level. The mix with 10% GP and 1.5% TDF gave the highest results: 22.7% higher compressive strength, 25.9% higher splitting tensile strength and 29.4% higher shear capacity than the control mix, a 34.6% higher first visible cracking load and 63.0% more energy absorbed up to 85% of the peak load after the peak. The ductility index changed little, and all beams failed in diagonal tension, but the fibers made the post-peak load drop more gradual. The combined gains in strength and shear capacity were lower than or close to the sum of the individual gains, indicating a combined rather than a synergistic effect.
+KW  - E8
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -3342,6 +3371,20 @@ KW  - E9
 ER  - 
 
 TY  - JOUR
+TI  - Environmental performance of hybrid composite panels incorporating coconut coir and granite waste: A comparative life cycle assessment
+AU  - Sakthiprasanth Kannan
+AU  - Elangovan Krishnan
+AU  - Ravindaran Thangavel
+PY  - 2026
+JO  - Environmental Progress & Sustainable Energy
+DO  - 10.1002/ep.70862
+UR  - https://doi.org/10.1002/ep.70862
+AB  - The environmental performance of hybrid composite panels incorporating agricultural and industrial residues is influenced by the selection of polymer resin systems. This research focuses on the evaluation of the environmental impacts resulting from the use of three coconut coir‐granite waste composite materials (HCP1‐HCP3) from cradle to gate, using a stated unit of 1 m 3. Life cycle assessment was performed using SimaPro 9.6, ecoinvent 3.9, ReCiPe 2016 Midpoint (H), and cumulative energy demand (CED) methods. For HCP1, HCP2, and HCP3, the GWP values were 4840, 4180, and 4580 kg CO 2 ‐eq/m 3, respectively, and HCP2 was found to reduce GWP by 13.6%, as compared with HCP1. On the other hand, HCP3 had the minimum water usage (38.2 m 3 /m 3) and minimum total CED (25.2 MWh/m 3), in contrast with 25.9 and 29.7 MWh/m 3 for HCP1 and HCP2, respectively. It was seen from the contribution analysis that the polymer resin and associated curing agents formed key environmental hotspots. The sensitivity and exploratory uncertainty analysis showed that the relative performance of the formulations was influenced by the proxy assumptions made about the speciality chemical inventory. These conclusions are limited to production‐stage impacts under the adopted modeling assumptions and do not establish performance‐equivalent environmental superiority.
+KW  - E3
+KW  - E8
+ER  - 
+
+TY  - JOUR
 TI  - Environmental process innovation and sustainable mining land management in the Philippine marble sector
 AU  - Ellaine Joy G. Eusebio
 AU  - Maria Victoria P. Tibon
@@ -3416,6 +3459,10 @@ JO  - Congresso Anual da ABM
 DO  - 10.5151/2594-5327-44216
 UR  - https://doi.org/10.5151/2594-5327-44216
 AB  - PDF | Este trabalho avaliou a viabilidade do uso de Resíduos de Rochas Ornamentais (RRO) na substituição parcial do plástico ABS (0%, 10%, 20% e 30% em massa) para a fabricação de novos filamentos sustentáveis voltados à manufatura aditiva. A metodologia consistiu na caracterização química do rejeito mineral, homogeneização por rota de dissolução química em acetona e posterior extrusão contínua a 220 °C. Os ensaios de fluorescência de raios X (FRX) confirmaram a identidade do resíduo como pó de granito devido aos teores de sílica (64,50%) e alumina (19,69%). A espectroscopia no infravermelho (FTIR) demonstrou que a mistura possui caráter estritamente físico, consolidando o perfil de uma blenda polimérica sem reações químicas, o que preservou a fusibilidade original do ABS para aplicação em impressão 3D. Os ensaios mecânicos comprovaram a viabilidade da substituição, revelando uma janela de oportunidade ecológica entre as condições de 10% e 20% de RRO, cuja queda de resistência à tração foi de apenas 14%. Por fim, a formulação com 30% de resíduo atingiu o limite de empacotamento máximo da carga, resultando em uma transição para o regime de fratura frágil com redução de 60,9% na resistência mecânica.
+KW  - E3
+KW  - E8
+KW  - E9
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -5813,6 +5860,24 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Migration and Deposition Characteristics of Radioactively Contaminated Granite Dust in an Underground Roadway－Experimental Chamber Intersection under Coupled Ventilation Velocity and Particle Size Effects: Implications for Geological Disposal of High-Level Radioactive Waste
+AU  - Mingchao Liu
+AU  - Wenzhou Xiao
+AU  - Nan Li
+AU  - 段先哲
+AU  - Zhenping Tang
+AU  - Yayun Ma
+AU  - Kaituo Shi
+PY  - 2026
+JO  - AIP Publishing
+DO  - 10.60893/figshare.pof.c.8867599
+UR  - https://doi.org/10.60893/figshare.pof.c.8867599
+AB  - Radioactively contaminated granite dust may migrate through underground roadway-chamber intersections under the combined effects of ventilation, gravitational settling, and turbulent dispersion. In this study, steady Reynolds-averaged Navier-Stokes (RANS) simulations using the shear-stress-transport (SST) k-ω model and one-way-coupled discrete phase model (DPM) tracking with discrete random walk (DRW) dispersion were conducted for five inlet velocities (0.15-0.55 m/s) and six particle diameters (1-10 μm). Mean-flow robustness and stochastic-sampling sensitivity were evaluated using a wall-resolved verification mesh, targeted unsteady RANS simulations, and DRW sampling tests. At 0.35 m/s, outlet escape decreased from 73.27% for 1 μm particles to 0.01% for 10 μm particles. The roadway-scale Stokes numbers ranged from 1.98 × 10⁻⁷ to 7.26 × 10⁻⁵, whereas the baseline idealized settling-to-advection time-scale ratio decreased from 11.50 to 0.11, indicating that the relative influence of gravitational settling increased with particle size, without a roadway-scale inertial transition. For 3 μm particles, refined simulations identified a narrow low-escape regime near 0.44-0.45 m/s. The escape fractions in the main case were 33.61%, 15.90%, and 43.02% at 0.35, 0.45, and 0.55 m/s, respectively. Expanded tracking datasets comprising 101,920 trajectories per velocity yielded bidirectional chamber-entrance exchange participation of 30.66%, 40.11%, and 30.89%, with conditional wall-capture fractions of 64.90%, 80.63%, and 49.86%. The non-monotonic escape response is associated with velocity-dependent exchange at the chamber entrance and subsequent particle-fate partitioning rather than residence time alone. These findings characterize configuration-specific physical transport and do not establish radiological risk or operational ventilation thresholds.
+KW  - E1
+KW  - E8
+ER  - 
+
+TY  - JOUR
 TI  - Mineral resources of Cuba — General overview
 AU  - Lindolfo Soares
 AU  - Wildor Theodoro Hennies
@@ -6337,6 +6402,15 @@ AB  - The Ornamental Stone Industry (OSI), an important economic sector in Brazi
 KW  - E6
 KW  - E7
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Ornamental stones of Eastern Kamchatka
+AU  - Dmitriy Savel'ev
+PY  - 2026
+DO  - 10.29039/conferencearticle_6b16917a5ff012.75357196
+UR  - https://doi.org/10.29039/conferencearticle_6b16917a5ff012.75357196
+AB  - This paper summarizes data on ornamental stone occurrences from Eastern Kamchatka and describes occurrences of agates with native copper in the Petropavlovsk-Kamchatsky area and jasper from the Kamchatsky Mys ophiolite complex.
 ER  - 
 
 TY  - JOUR
@@ -7437,6 +7511,20 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Respirable crystalline silica in engineered stone and natural stone fabrication dust: An evaluation of human health risks
+AU  - Michael E. Stevens
+AU  - Arya Shakya
+AU  - Quincy Perry
+AU  - David Weill
+AU  - Dennis J. Paustenbach
+PY  - 2026
+JO  - Chemico-Biological Interactions
+DO  - 10.1016/j.cbi.2026.112446
+UR  - https://doi.org/10.1016/j.cbi.2026.112446
+KW  - E9
+ER  - 
+
+TY  - JOUR
 TI  - Results of the particle size analysis of granite screenings from Chaplynskyi granite quarry LLC
 AU  - Oleksandr Shevchenko
 AU  - Yevhen Lapshyn
@@ -8052,6 +8140,7 @@ JO  - ASTM Standards
 DO  - 10.1520/c0616_c0616m-22r26
 UR  - https://doi.org/10.1520/c0616_c0616m-22r26
 AB  - This specification covers the material characteristics, physical requirements, and sampling method appropriate to the selection of quartz-based dimension stone for general building and structural purposes. Quartz-based dimension stone shall include stone that is sawed, cut, split, or otherwise finished or shaped, and shall specifically exclude molded, cast, or otherwise artificially aggregated units composed of fragments, and also crushed and broken stone. Quartz stones covered here shall be classified according to the free silica content, as follows: sandstone (I); quartzitic sandstone (II); and quartzite (III) The physical property requirements to which quartz-based stones shall adhere to are absorption by weight, density, compressive strength, modulus of rupture, and abrasion resistance.
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -8062,6 +8151,7 @@ JO  - ASTM Standards
 DO  - 10.1520/c0629_c0629m-22r26
 UR  - https://doi.org/10.1520/c0629_c0629m-22r26
 AB  - This specification covers the material characteristics, physical requirements, and sampling method appropriate to the selection of slate dimension stone for general building and structural purposes. Dimension slate shall include stone that is sawed, cut, split, or otherwise finished or shaped, and shall specifically exclude molded, cast, or otherwise artificially aggregated units composed of fragments, and also crushed and broken stone. It specifically excludes roofing slate and slate for industrial uses. Slates shall be selected for either exterior or interior use. The physical property requirements to which slate stones shall adhere to are absorption, abrasion resistance, acid resistance, and modulus of rupture (across grain and along grain).
+KW  - E7
 ER  - 
 
 TY  - JOUR
@@ -8352,6 +8442,22 @@ KW  - E8
 ER  - 
 
 TY  - JOUR
+TI  - Study on Dynamic and Static Mechanical Properties of High‑Strength Granite
+AU  - Yibo Liu
+AU  - Feng Hu
+AU  - Jihao Su
+AU  - Jize Mao
+PY  - 2026
+JO  - Journal of Physics Conference Series
+DO  - 10.1088/1742-6596/3353/4/042139
+UR  - https://doi.org/10.1088/1742-6596/3353/4/042139
+AB  - The dynamic mechanical behavior of surrounding rock under impact loading is critical for the anti-penetration design and damage assessment of deep underground protective structures. In this study, high-strength granite collected from a quarry in Foshan, Guangdong Province, China, was selected as the research material. Quasi-static uniaxial compression and Brazilian splitting tests were conducted using an MTS-322 fully automated rock mechanics testing system to obtain the fundamental mechanical parameters. Subsequently, dynamic compression and tensile tests were performed using a split Hopkinson pressure bar (SHPB) apparatus under strain rates ranging from 30 to 90 s −1 to investigate the strain-rate-dependent mechanical response of high-strength granite. The results demonstrate that granite exhibits pronounced strain-rate sensitivity under dynamic loading. Both dynamic compressive and tensile strengths increase significantly with increasing strain rate. The Dynamic Increase Factor (DIF) of tensile strength exhibits greater strain-rate sensitivity than that of compressive strength. Furthermore, within the investigated strain- rate range, granite maintains a stable strain-rate strengthening behavior without exhibiting an apparent threshold or saturation tendency. The findings provide valuable experimental insights into the dynamic failure characteristics of high-strength granite and contribute to the evaluation and design of underground protective structures subjected to impact loading.
+KW  - E1
+KW  - E6
+KW  - E7
+ER  - 
+
+TY  - JOUR
 TI  - Study on Mix Design and Mechanical Properties of Recycled Concrete Using Granite Waste Slag and Rice Straw Fibers
 AU  - Pei Yu
 AU  - Yanhai Cao
@@ -8542,6 +8648,21 @@ DO  - 10.1007/s11270-026-09866-7
 UR  - https://doi.org/10.1007/s11270-026-09866-7
 AB  - Abstract Sandstone and white gravel residues were converted into adsorbents through alkaline fusion using KOH. Successful amorphization increased the porosity and specific surface area of sandstone from 7.07 to 36.74 m 2 g⁻ 1 , yielding an adsorbent, ASA, with markedly enhanced adsorption performance. Four probe cationic/anionic molecules were initially evaluated, with ASA exhibiting the highest adsorption capacity towards Crystal Violet (78.34 mg g⁻ 1 ; 81.24% removal). Response surface methodology optimized adsorption at an adsorbent dosage of 0.8 g L⁻ 1 and pH 9. Equilibrium was reached within 60 min, with a maximum adsorption capacity of 129.11 mg g⁻ 1 at 298 K. Thermodynamic analysis indicated that adsorption is spontaneous, exothermic, and predominantly driven by electrostatic interactions. At the optimum adsorption condition, only Crystal Violet and Methylene Blue remain in their cationic forms, favoring electrostatic attraction toward the negatively charged ASA surface (point of zero charge = 6.4). To rationalize the experimental adsorption behavior, quantum chemical calculations were performed using the predominant ionic forms of the investigated dyes. Although both dyes exhibited favorable electronic properties, Crystal Violet presented a broader and more accessible positive electrostatic potential distribution, intermediate electrophilicity (ω = 15.6 eV), and low chemical hardness (η = 1.48 eV), favoring multiple interactions and better accommodation on the ASA surface, consistent with its superior experimental results. At last, ASA maintained satisfactory performance over four adsorption–desorption cycles. These results demonstrate that alkaline fusion is an effective strategy for converting ornamental stone residues into a promising and reusable adsorbent for dye-contaminated wastewater.
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Sustainable Valorization of Ornamental Rock Waste in the Production of Low-Water-Absorption Floor Tiles: An Integrative Review
+AU  - Wellington Fernandes Junior
+AU  - José Nilson França de Holanda
+PY  - 2026
+JO  - Processes
+DO  - 10.3390/pr14244031
+UR  - https://doi.org/10.3390/pr14244031
+AB  - The ornamental rock industry generates huge amounts of granitic rock wastes, which need to be disposed of sustainably. In this context, studies indicate that a sustainable solution lies in the valorization of granitic rock wastes in the ceramic tile industry, which is facing a growing shortage of feldspathic fluxes. This article presents an integrative literature review on the valorization of granitic rock wastes, with a particular focus on low-water-absorption floor tiles (groups BIa and BIb of the ISO 13006 standard). The analysis of articles published from 2001 to 2026 followed a protocol adapted from PRISMA 2020, including a flowchart, counts by database, a list of excluded studies, a completeness matrix, and impact indicators per study. A total of 646 records were identified (612 in six databases and 34 by citation searching), resulting in 16 studies in the strict corpus (13 in group BIa and 3 in group BIb). The findings indicate the technological feasibility of replacing feldspar with granitic rock wastes in low-water-absorption floor tiles, demonstrated mainly at laboratory scale. Its contribution to the circular economy remains a potential one, as no study assessed life cycle impacts, costs, natural radioactivity or occupational exposure to crystalline silica, and leaching was assessed in only two studies. Finally, future perspectives are discussed.
+KW  - E3
+KW  - E8
+KW  - E9
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -8762,6 +8883,23 @@ AB  - ABSTRACT This study reports the development of hybrid composites comprisin
 KW  - E7
 KW  - E8
 KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - Synergistic effects of silica derived granite dust and MoS2 on oil-water separation performances of mixed matrix PES membrane
+AU  - Nurina Adriana Abdul Razak
+AU  - Nur Hidayati Othman
+AU  - Nurul Syazana Fuzil
+AU  - Muhammad Shafiq Mat Shayuti
+AU  - Aidah Jumahat
+AU  - Napisah Sapiai
+AU  - Woei Jye Lau
+AU  - Ahmad Fauzi Ismail
+PY  - 2026
+JO  - Materials Today: Proceedings
+DO  - 10.1016/j.matpr.2023.02.026
+UR  - https://doi.org/10.1016/j.matpr.2023.02.026
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -9043,6 +9181,15 @@ AB  - PDF | O Brasil ocupa posição de destaque entre os países que mais produ
 KW  - E6
 KW  - E7
 KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - Textures (2D and 3D), mineralogy and geochemistry of roman ornamental stones and mortars: The thermal baths of Teate Marrucinorum (Chieti, Italy)
+AU  - Arianna Casarin
+PY  - 2026
+JO  - Plinius
+DO  - 10.19276/plinius.2026.01.003
+UR  - https://doi.org/10.19276/plinius.2026.01.003
 ER  - 
 
 TY  - JOUR
@@ -11549,6 +11696,23 @@ KW  - E1
 KW  - E5
 KW  - E7
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Assessment of influence of granite waste powder on fresh, mechanical and durability characteristics of fibre reinforced self-compacting concrete
+AU  - R. Regupathi
+AU  - Sundaresan Srividhya
+AU  - Ramaiah Prakash
+AU  - M. Vinod Kumar
+PY  - 2025
+JO  - STRUCTURAL ENGINEERING AND MECHANICS
+DO  - 10.12989/sem.2025.93.5.399
+UR  - https://doi.org/10.12989/sem.2025.93.5.399
+AB  - In recent years the integration of sustainable supplementary cementitious materials in construction has gained substantial importance as part of efforts to improve carbon neutrality and reduce the ecological footprint of building industries. Sustainable development seeks the minimization of natural resource consumption by enhancing efficiency in their reuse and recycling processes. Granite waste powder was partially replaced for cement at percentages of 0%, 5%, 10%, 15%, 20%, and 25% by weight of cement. Polypropylene chopped fibers were added in the concrete mixture at volumetric percentages of 0%, 0.1%, 0.2%, 0.3%, and 0.4%. The fresh properties of concrete such as flowability, passing ability and resistance to segregation were performed to check the self-compacting characteristics of various mix. Mechanical properties such as compressive strength, tensile strength, and flexural strength have been analyzed in order to ascertain the structural behavior. Also, durability properties such as water absorption, chloride penetration resistance and acid attack resistance have been studied so as to estimate the long-term performance of fibre reinforced self-compacting concrete. Experimental results obtained indicate that there is a synergy effect due to the inclusion of granite waste powder and polypropylene fibers on fresh and hardened characteristics. It improves the eco-efficiency of the concrete with respect to cement substitution by granite waste and maintains the workability and sufficient strength. By this approach, it is possible to reduce the construction cost besides supporting environmental sustainability by reducing waste production and conserving natural resources.
+KW  - E6
+KW  - E7
+KW  - E8
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -14574,6 +14738,22 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Experimental Evaluation Of Marble Waste As Partial Coarse Aggregate In Fly Ash–GGBS-Based Alkali-Activated Concrete
+AU  - M Karuna
+AU  - YSS Parvathi
+AU  - D Himaja
+PY  - 2025
+JO  - International Journal of Engineering Science and Advanced Technology
+DO  - 10.64771/ijesat.2025.v25.i03.4145
+UR  - https://doi.org/10.64771/ijesat.2025.v25.i03.4145
+AB  - Concrete Has Been An Essential Construction Material Throughout History Due To Its Strength, Durability, Versatility, And Affordability. However, Traditional Concrete Production Primarily Relies On Ordinary Portland Cement (OPC), Whose Manufacturing Process Consumes Significant Energy And Releases Considerable Carbon Dioxide (CO₂) Emissions. Increasing Cement Consumption, Environmental Pollution, And Depletion Of Natural Aggregates Create Major Sustainability Challenges. Conventional Concrete Also Depends Heavily On Natural Resources And Contributes To Industrial Waste Accumulation. Therefore, There Is A Need To Develop Environmentally Friendly Alternatives That Reduce Cement Dependency And Promote Waste Utilization. This Study Proposes Marble Waste-Based Alkali-Activated Concrete (AAC) Using 60% Fly Ash And 40% Ground Granulated Blast Furnace Slag (GGBS) As Binders, Activated With 10M Sodium Hydroxide (NaOH) And Sodium Silicate (Na₂SiO₃). Marble Waste Is Incorporated As A Partial Replacement For Coarse Aggregate At 0%, 10%, 20%, 30%, 40%, And 50%. The Experimental Investigation Evaluates Workability Through Slump Tests And Mechanical Performance Through Compressive Strength Tests Under Different Curing Conditions. Results Indicate That 30% Marble Waste Replacement Achieves The Maximum Compressive Strength Of 68 MPa After 28 Days Of Ambient Curing. This Approach Promotes Sustainable Construction, Industrial Waste Recycling, Natural Aggregate Conservation, And Reduced Dependence On Conventional Cement.
+KW  - E7
+KW  - E8
+KW  - E9
+KW  - E11
+ER  - 
+
+TY  - JOUR
 TI  - Experimental Investigation of Alccofine Based M40 Grade Concrete with Granite Dust
 AU  - G. PRASANNA KUMAR
 AU  - CHALLA PRABHAKAR
@@ -14920,6 +15100,17 @@ JO  - International Journal of Integrated Engineering
 DO  - 10.30880/ijie.2025.17.04.015
 UR  - https://doi.org/10.30880/ijie.2025.17.04.015
 AB  - The granite processing industry produces substantial amounts of residual granite waste daily. This waste is collected through a filtration process during the drying and heating stages of concrete mixture production. This study conducts an experimental investigation into the potential use of granite fly ash (GD) as a filler to enhance the fatigue properties of basalt/glass composites (BFRC/GFRC). The research focuses on evaluating the tensile and fatigue characteristics of the developed fiber-reinforced polymer (FRP) composites. Composite samples were fabricated by incorporating granite fly ash (GD) in varying proportions, namely 1wt%, 3wt%, and 5wt%. The FRP laminates were produced using a hand lay-up technique with silicon mold and were cut using a cutting machine. The study's findings indicate significant improvements in tensile and fatigue properties, especially for FRP with 3% weight loading, in both BFRC and GFRC. Notably, adding just 1wt% granite fly ash (GD) resulted in an 8.6% increase in tensile and a substantial 26.9% increase in modulus for the BFRC composite. Under fatigue loading, the fatigue properties of the BFRP specimens showed better fatigue properties compared to GFRC. Furthermore, enhanced fatigue life counts were noted for the composite labeled BG3, which includes 3.0 vol% granite fly ash. However, an increase to 5.0 vol% resulted in a reduction in fatigue life counts. In summary, the study highlights the beneficial impact of incorporating granite fly ash, particularly within the 1%, 3%, and 5% weight range, on the mechanical properties of both BFRC and GFRC composites.
+KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Feasibility of Marble Processing Waste as Non-conventional Fill in Geotechnical Applications
+AU  - Jagdish Lohar
+AU  - Neha Shrivastava
+PY  - 2025
+JO  - Journal of mining and environment
+DO  - 10.22044/jme.2024.14410.2710
+UR  - https://doi.org/10.22044/jme.2024.14410.2710
 KW  - E8
 ER  - 
 
@@ -17504,6 +17695,22 @@ PY  - 2025
 JO  - Rilem bookseries
 DO  - 10.1007/978-3-031-92777-5_72
 UR  - https://doi.org/10.1007/978-3-031-92777-5_72
+KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Numerical Modeling of Discontinuities to Determine the Optimal Direction of Dimension Stone Extraction (Case Study: Melika Kerman Marble Quarry, Central Iran)
+AU  - سینا علیزاده
+AU  - Mohammad R. Ghassemi
+AU  - Mehran Arian
+AU  - Ali Solgi
+AU  - Zahra Maleki
+AU  - Reza Mikaeil
+PY  - 2025
+JO  - Journal of mining and environment
+DO  - 10.22044/jme.2025.14954.2850
+UR  - https://doi.org/10.22044/jme.2025.14954.2850
+KW  - E1
 KW  - E8
 ER  - 
 
@@ -21186,6 +21393,22 @@ KW  - E8
 ER  - 
 
 TY  - JOUR
+TI  - The way to “limited” and “precious” marble. A Sustainable prospective for quarrying in the Apuan Alps Geopark
+AU  - Alessia Amorfini
+AU  - Antonio Bartelletti
+AU  - Giuseppe Ottria
+AU  - Ilaria Rosani
+PY  - 2025
+JO  - CNR ExploRA
+UR  - https://hdl.handle.net/20.500.14243/538454
+AB  - This study addresses the critical issue of sustainable management of the world-renowned Apuan marble quarries within the Apuan Alps UNESCO Global Geopark, Italy. Facing a shift towards raw material export and diminishing local processing, the Geopark authority proposes a contingency plan to prioritize high-value applications and preserve the cultural and economic significance of these ornamental stones. Central to this strategy is the development of a comprehensive inventory of 36 historically and culturally valuable marble varieties, identified based on ancient use, distinct recognition, and limited availability. This inventory, constructed through extensive bibliographic research and geological expertise, provides detailed descriptions of each variety, including taxonomy, geological origin, historical quarrying information, and lithological characteristics. By emphasizing the historical and artistic value of Apuan marbles, this inventory aims to support a transition towards a "limited" and "precious" approach, promoting sustainable use and high-quality craftsmanship, thereby ensuring the long-term preservation and economic viability of this unique resource.
+KW  - E1
+KW  - E6
+KW  - E8
+KW  - E10
+ER  - 
+
+TY  - JOUR
 TI  - Theoretical Prototyping System for Sustainable Bricks Incorporating Stone Waste
 AU  - Arianna Baccaro
 AU  - Silvana Bruno
@@ -21374,7 +21597,10 @@ JO  - Anais do Congresso Internacional de Engenharia Mecânica e Industrial
 DO  - 10.29327/27644294.1240945
 UR  - https://doi.org/10.29327/27644294.1240945
 AB  - A indústria da construção civil é um setor em constante evolução, tendo muita importância no desenvolvimento econômico, sendo uma das principais áreas consumidoras dos recursos naturais e com grande potencial para o reaproveitamento de resíduos na produção de materiais, como por exemplo, o aproveitamento dos resíduos da mineração. Assim, o propósito deste estudo foi analisar as propriedades físicas e mecânicas do concreto quando o agregado miúdo é parcialmente substituído pelo resíduo de rochas ornamentais. Para avaliar essas propriedades, a substituição foi feita em proporções de 25%, 50% e 75%. Inicialmente, os materiais foram caracterizados para a dosagem ideal do concreto. Em seguida, moldaram-se corpos de prova cilíndricos com dimensões de 10 cm x 20 cm. As análises das propriedades do concreto no estado endurecido, nas diferentes formulações, foram realizadas por meio de ensaios de resistência à compressão após 7 e 28 dias de cura, e ensaio de absorção de água. Após a conclusão dos experimentos laboratoriais, constatou-se que as composições químicas do resíduo com os demais materiais presentes no concreto são compatíveis. Além disso, nos ensaios de resistência à compressão, as composições de 25% e 50% demonstraram uma resistência superior após a cura de 28 dias.
+KW  - E6
+KW  - E7
 KW  - E8
+KW  - E11
 ER  - 
 
 TY  - JOUR
