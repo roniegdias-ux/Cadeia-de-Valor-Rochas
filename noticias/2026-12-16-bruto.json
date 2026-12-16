@@ -1,11 +1,11 @@
 {
  "meta": {
-  "gerado_em": "2026-12-16T04:19:12.531668+00:00",
-  "janela_inicio": "2026-12-09T04:19:12.531668+00:00",
+  "gerado_em": "2026-12-16T19:26:52.997497+00:00",
+  "janela_inicio": "2026-12-09T19:26:52.997497+00:00",
   "fontes_tentadas": 18,
   "fontes_com_erro": 0,
-  "itens_na_janela_dedup": 5,
-  "itens_novos": 0,
+  "itens_na_janela_dedup": 7,
+  "itens_novos": 2,
   "descartados_filtro": 23,
   "degradada": false
  },
@@ -15,20 +15,9 @@
    "url": "https://news.google.com/rss/search?q=%22rochas+ornamentais%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "http": 200,
    "tentativas": 1,
-   "itens_totais": 17,
-   "na_janela": 10,
-   "relevantes": 4,
-   "sem_data": 0,
-   "erro": null
-  },
-  {
-   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
-   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "http": 200,
-   "tentativas": 1,
-   "itens_totais": 9,
-   "na_janela": 5,
-   "relevantes": 2,
+   "itens_totais": 18,
+   "na_janela": 11,
+   "relevantes": 5,
    "sem_data": 0,
    "erro": null
   },
@@ -37,9 +26,20 @@
    "url": "https://news.google.com/rss/search?q=%22setor+de+rochas%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "http": 200,
    "tentativas": 1,
-   "itens_totais": 8,
+   "itens_totais": 9,
    "na_janela": 2,
-   "relevantes": 1,
+   "relevantes": 2,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 6,
+   "relevantes": 2,
    "sem_data": 0,
    "erro": null
   },
@@ -49,7 +49,7 @@
    "http": 200,
    "tentativas": 1,
    "itens_totais": 3,
-   "na_janela": 2,
+   "na_janela": 1,
    "relevantes": 1,
    "sem_data": 0,
    "erro": null
@@ -70,8 +70,19 @@
    "url": "https://news.google.com/rss/search?q=%22Brazilian+granite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "http": 200,
    "tentativas": 1,
-   "itens_totais": 3,
+   "itens_totais": 2,
    "na_janela": 2,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian quartzite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 1,
    "relevantes": 1,
    "sem_data": 0,
    "erro": null
@@ -92,7 +103,7 @@
    "url": "https://news.google.com/rss/search?q=%22m%C3%A1rmore+e+granito%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "http": 200,
    "tentativas": 1,
-   "itens_totais": 8,
+   "itens_totais": 9,
    "na_janela": 1,
    "relevantes": 0,
    "sem_data": 0,
@@ -114,7 +125,7 @@
    "url": "https://news.google.com/rss/search?q=Abirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "http": 200,
    "tentativas": 1,
-   "itens_totais": 0,
+   "itens_totais": 1,
    "na_janela": 0,
    "relevantes": 0,
    "sem_data": 0,
@@ -145,17 +156,6 @@
   {
    "fonte": "GN[pt] rochas tarifa Estados Unidos granito",
    "url": "https://news.google.com/rss/search?q=rochas+tarifa+Estados+Unidos+granito+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "http": 200,
-   "tentativas": 1,
-   "itens_totais": 1,
-   "na_janela": 0,
-   "relevantes": 0,
-   "sem_data": 0,
-   "erro": null
-  },
-  {
-   "fonte": "GN[en] \"Brazilian quartzite\"",
-   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "http": 200,
    "tentativas": 1,
    "itens_totais": 1,
@@ -209,27 +209,47 @@
    "erro": null
   }
  ],
- "itens": [],
+ "itens": [
+  {
+   "titulo": "Como fica a escala 5x2 no setor de rochas ornamentais - G1",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2ZER21kNUE3cURiX2llUU16cnR6bDdLVDlNT19GdEVrV2tVbGJ5YUc2bVNsMGtfV1ItY2FhM2l4bzJ5ZGJEYkZLOGpOeGVBc3k3WjFsSGJDeEo1OVNBX3ZTMmFjRlB6Y1U1b0pCenlRYzN4UWFxRkw5U0xncnAzcGt0STlzd0tPdW9CbmtwRGVfX3B5MVpXTEE3bTF6LUxWOWxYTDRJWnVRQnVCd25acXg0YXotWHd6RHRnSnZacFdweFpteG1nR29nTHFyZ9IB3AFBVV95cUxNYTM3OG5aa2hyRTRtZWpXcU9pOTBCTDdGeVFfVl9nakFqbExwZ1dKc3pNUS12VFVXZ2pjbDJHclV6cmprUGpZY2p1d3ExVG1sSm82Ukx3SjJtdnlENG5GZjJjb3lJR1R5WVlvSHp1a0tMRnRqbE1FVldTVHZ4Sk5rbndHOFk4TWQzTG5mTGlWNXhBRU9BUjJFdmZma3ZvaXh4NU4taTRVeTAyN0tMN2JpYk5hOGp2MVpzWEw1VGpnYmlmZE5McUNEbGRSeW5CZHdvcmNnMmltRGd3aDk3?oc=5",
+   "publicado": "2026-12-16T16:23:03+00:00",
+   "resumo": "Como fica a escala 5x2 no setor de rochas ornamentais &nbsp;&nbsp; G1",
+   "veiculo": "G1",
+   "relevancia": "forte:setor de rochas",
+   "elos_pre": [],
+   "chave": "como fica a escala 5x2 no setor de rochas ornamentais",
+   "fontes": [
+    "GN[pt] \"rochas ornamentais\"",
+    "GN[pt] \"setor de rochas\""
+   ]
+  },
+  {
+   "titulo": "Stakeholder Gold Receives First Taj Mahal Quartzite Payment, Accelerates Commercialization of Brazilian Quarries - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMXRjQVV0cHpkRWhvdlFvdnpBbzFQMXNwbVl5NXRYdUY3UlpLak9GT0VuSW4xMXdycS1aQmhoZ25BX01vejJtYVNfQXhray1MaGlNWlQ1d1hjRjVrcklWdmtPTEVZclJsVUpWZmNuV05tclQxdGZNTmlqSGJRY1NDbFlzN2sxbGlqWFM3NGlCN2NZUWR6eVZKRVZaSnh4RWpYcjJYUExkSExoeW9lT1hOVGFZMW1hTmYtYVZyOUcwOGUyekVlaHZFMUhtdDN2NGgtYklzVUVyaEJlZzBNa0xybWM1V3NKakR4N3RocW9jT0syR2VVcGEtT05WUTJxZmlWTjBvUg?oc=5",
+   "publicado": "2026-12-16T14:00:00+00:00",
+   "resumo": "Stakeholder Gold Receives First Taj Mahal Quartzite Payment, Accelerates Commercialization of Brazilian Quarries &nbsp;&nbsp; TradingView",
+   "veiculo": "TradingView",
+   "relevancia": "composto:quartzite+quarries",
+   "elos_pre": [
+    "E1"
+   ],
+   "chave": "stakeholder gold receives first taj mahal quartzite payment accelerates commercialization of brazilian quarries",
+   "fontes": [
+    "GN[en] \"Brazilian quartzite\""
+   ]
+  }
+ ],
  "descartados_filtro": [
-  {
-   "fonte": "GN[pt] quartzito exportação",
-   "titulo": "Sudene registra US$ 25,7 bilhões nas exportações de janeiro a novembro do Nordeste - Folha de Pernambuco",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjhPcmsweG16OTlOVGRVS2tPNFQ4WkRNYzJBUUN2SWNyMndvaVYycloyODhFbmpISXVWOU1mWXNLSE1YUUFHMzhMdzI5YzJPeXlrRHlIWGlyblJyNlphX09PcHluSjdCWGJtN2VqTDlRSF9FdmxqSURiZmNpbW5DYS1xSW8zMjF1T0U5OGVKSk4zOW5Nd2ZkbkVTQ2Nsd0hwU2psVnpPTjhaaHZseDBJVzhR0gG2AUFVX3lxTE1WdEUtNVBOeTVXbnBMaHI0SXdxaFFyc1MzUnJ5NjBaWS1tRUtSZ0F0aG5hZWtabFM4TDI2cTFhTHc0Uno3SVZ5VU40WVFtaDY1ZlZBdzhDcG1PVHdRTEpRSjBIaGphMm55dEJaZnhQOUJyQXRnVm1FUzE2UFROYndxYkpCYzJOMERudmdOS0V6b2h4cHRlMHJfQ201VVdrZmloQ0RhTDNkYnA4Z2J3SUo2RXVPMWZB?oc=5"
-  },
-  {
-   "fonte": "GN[pt] \"rochas ornamentais\"",
-   "titulo": "Reforma Tributária acende alerta na indústria do Espírito Santo - ES Hoje",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ZFTjVPZE1Xams2N1FqMlA1cVB2bGxid0JhN2lQQkUwLTd1RkluMFBBVy0ybWNlT3ZUY0t0TmgzLTE0VWN1VjYyNm42MklxYkdNOWdaUjB3VXhhdmZEWi1zS2VaVXhnREVZVDRkZl9zZ3Flb1ZYdUxWRHVZQXZyUGN6UU1xM1phX2o0ZnlxZS1JdXpCeE55SjBUOElRaFVpRHFLSnFB?oc=5"
-  },
   {
    "fonte": "GN[pt] \"mármore e granito\"",
    "titulo": "Edital de Convocação – Assembleia Geral Ordinária – Sindicato dos Trabalhadores nas Indústrias da Construção Civil, do Mobiliário, Indústrias de Serrarias, Carpintarias, Tanoarias, Madeiras Compensadas e Laminadas, Aglomerados de Chapas de Fibras - Testo Notícias",
    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPX3RSeFFTUnN3VS1MWjJDb2NsRnVqUjFQdFFxeGxNa21obUl2aElnazdGVUpDZDRZc1dOVjRtTU5rWDdvVXRDdE0ybnNsOTdtY2NEczFwRk9PZFRtWHVaN01INEZEUllJTXdIakpkblQ0QmJ1MjZnem9Wa25XU0FoaUw4Y0RVSkcyTXFtbEdUSWVaN1BSa1pyTHdYSXRpU2J1UE9oenUyZEVLemtCN3R0NTEwX3BVM3pYdTRZWC1iOXQtdWtPM2RRdnBnN2NVQnhvcVBSTk0xV25na0dkUU9vSjB0TzY0TUoxd3cxblhOQjY3c01YM1VTaFZJbTluV1pSMmR5STUxb04wck5wOTdzNkVveDR4ajl2cml5Y3ZJeXVxa2R4b3pTYUFtRTNUMW53NlRGcFdnZm1RQzlOQzJWWDdjQXFiQQ?oc=5"
   },
   {
-   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
-   "titulo": "Da pedra, oportunidade: o que a Rochativa ensina ao Espírito Santo - Aqui Notícias",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSGw2cHhOU1hmbDQ3U3lYRzQ2RHh6VE91cE84cTVaTmZvZGdNenlZc2ktZFNjMEhidkZyZ3RMTnNGTmlKNTNzTnFsWmEzQ25Qcy1FRDNzeWVNQmlwWjJqWnRpU3FBUmJZNUpIaUU1a2ZyeGNfNy1lSTFrckFJUzlmM250UlhkblZvUGJQeHNpQVVBUWctLWlvbmtvUmNGWEU?oc=5"
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Reforma Tributária acende alerta na indústria do Espírito Santo - ES Hoje",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ZFTjVPZE1Xams2N1FqMlA1cVB2bGxid0JhN2lQQkUwLTd1RkluMFBBVy0ybWNlT3ZUY0t0TmgzLTE0VWN1VjYyNm42MklxYkdNOWdaUjB3VXhhdmZEWi1zS2VaVXhnREVZVDRkZl9zZ3Flb1ZYdUxWRHVZQXZyUGN6UU1xM1phX2o0ZnlxZS1JdXpCeE55SjBUOElRaFVpRHFLSnFB?oc=5"
   },
   {
    "fonte": "GN[pt] \"rochas ornamentais\"",
@@ -239,7 +259,7 @@
   {
    "fonte": "GN[pt] \"rochas ornamentais\"",
    "titulo": "MATO GROSSO | Projeto de lei inclui a mineração no Fundo Estadual de Transporte e Habitação - Brasil Mineral",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtxR2JNU0lhTUgwY0NsUTBWQVRxMFVOVGdwLTFzZU9XNG5ETGlMWWpZd3ViT2JYaWlGTWJDVG50YVpKTENBUUJWQTg1a2c0blMtQWZ1eEM2MlFEMTZmVDBQVnJuVlBVOGlhVElvNG9IT1IwXzhLTTEzeUVwRDJhT3AwdlBuZVRuREh0ZUhvZ1lKZmZ3RlJXZ2diaTVabWJUVEMzM25wdW1QRmxxSXV6SVljeEhLLVptS3hF?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVZ4dHRKZU5EZW5teHR3WUNtb2tLaHF5NWttalNyWEZqV1YyOWUtdkJoZWF0ZHByakM3a3RDLThsLUZtVGxLQ3h0LXltNU5zQktSVlo0WFh3a3RnSk14NFBTRDhEVW9udUpMcjFHdEhmdTltME5UWTVOVTRqN2hUTmw1aHpIM3RGZzhqR1hDMVMtTDdlbDFjR1QtT1dpZnVXSldRaHNUR05aYlNOTjlBbHlBS0NmUQ?oc=5"
   },
   {
    "fonte": "GN[pt] \"rochas ornamentais\"",
@@ -262,9 +282,14 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlJHU1RWX09KZjFjSHFOMVBzQzdaaXVmdnFPQnYyQl9iRnZ5YmU1TUdrZFI5Tk1mcjRtX0s5MUo5QTN1aFBFclE4OHBxZmN1SHR6VVA4d3ZvaXBGQUxwd3RLNDFRSGJCMnk0YTRtM1Mycm9LWWFndjY5dHRuaHN4M2VnYlRSM2d6X3B1R0h2TVJRRGxIMTFja3RjR2dadFVyYUZxX0NneWNUN29BWDNBN3pObGI?oc=5"
   },
   {
-   "fonte": "GN[en] \"natural stone\" Brazil",
-   "titulo": "Pyroxenite Market Size, Share & Forecast 2036 - Fact.MR",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSThwZDlnMTZQNUIwNVowNnlVU0cxWUM3N2hPXzNyZjR0T2dJUlE1aUJLS1lBamhpU2FHX0wyWGRSVFg1R3VwSVZHZnZXV2czcDNqU2xMeWtkVWc?oc=5"
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Caminhão carregado de bebidas tomba e bloqueia Serra da Aliança, em Muqui - A Gazeta",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Consultoria sul-capixaba presente em 5 estados apresenta a nova marca em Cachoeiro - Aqui Notícias",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1OWGRCbEx3STdJZGZIX3g4NXdQLW5XNGxfSWRtSVg1YmpNWk9WMDlmV0s1OWYxaWdFTVBuM05hckZTdTY2V2Z6OTZYUkxqZ0lHRjFiRW9mT081cVdyV0twclNGT0ZNRXpxd0lyTmxRVmN0Qk41a1p6OENwM3RhR0d5RnBfN09FRW9uUDhSelZzZTBUU01jdXJ3R2tNSTBDVkVUNG1ORDV2T0dXM1E?oc=5"
   },
   {
    "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
@@ -273,58 +298,63 @@
   },
   {
    "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
-   "titulo": "Consultoria sul-capixaba presente em 5 estados apresenta a nova marca em Cachoeiro - Aqui Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1OWGRCbEx3STdJZGZIX3g4NXdQLW5XNGxfSWRtSVg1YmpNWk9WMDlmV0s1OWYxaWdFTVBuM05hckZTdTY2V2Z6OTZYUkxqZ0lHRjFiRW9mT081cVdyV0twclNGT0ZNRXpxd0lyTmxRVmN0Qk41a1p6OENwM3RhR0d5RnBfN09FRW9uUDhSelZzZTBUU01jdXJ3R2tNSTBDVkVUNG1ORDV2T0dXM1E?oc=5"
+   "titulo": "Da pedra, oportunidade: o que a Rochativa ensina ao Espírito Santo - Aqui Notícias",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSGw2cHhOU1hmbDQ3U3lYRzQ2RHh6VE91cE84cTVaTmZvZGdNenlZc2ktZFNjMEhidkZyZ3RMTnNGTmlKNTNzTnFsWmEzQ25Qcy1FRDNzeWVNQmlwWjJqWnRpU3FBUmJZNUpIaUU1a2ZyeGNfNy1lSTFrckFJUzlmM250UlhkblZvUGJQeHNpQVVBUWctLWlvbmtvUmNGWEU?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "titulo": "Pyroxenite Market Size, Share & Forecast 2036 - Fact.MR",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSThwZDlnMTZQNUIwNVowNnlVU0cxWUM3N2hPXzNyZjR0T2dJUlE1aUJLS1lBamhpU2FHX0wyWGRSVFg1R3VwSVZHZnZXV2czcDNqU2xMeWtkVWc?oc=5"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Tudo que ela toca vira ouro: o ‘toque de midas’ de uma designer multifacetada",
-   "link": "https://www.folhavitoria.com.br/social/tudo-que-ela-toca-vira-ouro-o-toque-de-midas-de-uma-designer-multifacetada/"
+   "titulo": "Alto padrão em Aracruz: empresa apresenta lotes com preços a partir de R$ 450 mil ao mercado",
+   "link": "https://www.folhavitoria.com.br/economia/alto-padrao-em-aracruz-empresa-apresenta-lotes-com-precos-a-partir-de-r-450-mil-ao-mercado/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Família Souto celebra o final do ano naquele melhor estilo natalino",
-   "link": "https://www.folhavitoria.com.br/social/familia-souto-recebe-nomes-da-arquitetura-e-decoracao-naquele-melhor-estilo-natalino/"
+   "titulo": "Adeus, progressiva: 3 produtos deixam seu cabelo liso da raiz às pontas em casa",
+   "link": "https://www.folhavitoria.com.br/beleza/adeus-progressiva-3-produtos-deixam-seu-cabelo-liso-da-raiz-as-pontas-em-casa/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Papai Noel da vida real troca o trenó por uma Fiat Toro no Natal da OLX",
-   "link": "https://www.folhavitoria.com.br/cotidiano/papai-noel-da-vida-real-troca-o-treno-por-uma-fiat-toro-no-natal-da-olx/"
+   "titulo": "Unhas bonitas em casa: 6 dicas para cuidar das cutículas sem gastar no salão",
+   "link": "https://www.folhavitoria.com.br/beleza/unhas-bonitas-em-casa-6-dicas-para-cuidar-das-cuticulas-sem-gastar-no-salao/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Ricardo diz que Pazolini não é obrigado a manter Estado Presente: “Só ele mandar uma lei”",
-   "link": "https://www.folhavitoria.com.br/politica/ricardo-diz-que-pazolini-nao-e-obrigado-a-manter-estado-presente-so-ele-mandar-uma-lei/"
+   "titulo": "“Começa o fim da escala 6×1”, diz Lula em vídeo sobre nova jornada",
+   "link": "https://www.folhavitoria.com.br/politica/comeca-o-fim-da-escala-6x1-diz-lula-em-video-sobre-nova-jornada/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Vai ao supermercado no domingo? Atenção às datas autorizadas no ES",
-   "link": "https://www.folhavitoria.com.br/economia/vai-ao-supermercado-no-domingo-atencao-as-datas-autorizadas-no-es/"
+   "titulo": "Receita caseira para disfarçar cabelo branco: veja como fazer",
+   "link": "https://www.folhavitoria.com.br/beleza/receita-caseira-para-disfarcar-cabelo-branco-veja-como-fazer/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Ano Novo sem retoques: 5 segredos para fazer a maquiagem durar durante toda a festa",
-   "link": "https://www.folhavitoria.com.br/beleza/ano-novo-sem-retoques-5-segredos-para-fazer-a-maquiagem-durar-durante-toda-a-festa/"
+   "titulo": "Homem de 58 anos desaparece há 20 dias e família encontra casa revirada na Serra",
+   "link": "https://www.folhavitoria.com.br/policia/homem-de-58-anos-desaparece-ha-20-dias-e-familia-encontra-casa-revirada-na-serra/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Creme Nivea da latinha azul acaba com celulite? Veja para que ele serve e como aproveitar",
-   "link": "https://www.folhavitoria.com.br/beleza/creme-nivea-da-latinha-azul-acaba-com-celulite-veja-para-que-ele-serve-e-como-aproveitar/"
+   "titulo": "7 dicas para fazer as unhas em casa e deixar o esmalte intacto por dias",
+   "link": "https://www.folhavitoria.com.br/beleza/7-dicas-para-fazer-as-unhas-em-casa-e-deixar-o-esmalte-intacto-por-dias/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Greve de garis deixa ruas sem coleta de lixo há sete dias em Guarapari",
-   "link": "https://www.folhavitoria.com.br/cotidiano/greve-de-garis-deixa-ruas-sem-coleta-de-lixo-ha-sete-dias-em-guarapari/"
+   "titulo": "Mpox tem vacina? Veja quem pode se imunizar pelo SUS e como funciona",
+   "link": "https://www.folhavitoria.com.br/saude/mpox-tem-vacina-veja-quem-pode-se-imunizar-pelo-sus-e-como-funciona/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Protetor solar em stick: 3 opções práticas para levar na bolsa e usar no verão",
-   "link": "https://www.folhavitoria.com.br/beleza/protetor-solar-em-stick-3-opcoes-praticas-para-levar-na-bolsa-e-usar-no-verao/"
+   "titulo": "Confira a lista atualizada de campeões mundiais após o bicampeonato do PSG",
+   "link": "https://www.folhavitoria.com.br/esportes/confira-a-lista-atualizada-de-campeoes-mundiais-apos-o-bicampeonato-do-psg/"
   },
   {
    "fonte": "Folha Vitória",
-   "titulo": "Cabelo com frizz e quebra? Finalizador de R$ 29,90 promete selar cutículas e proteger os fios",
-   "link": "https://www.folhavitoria.com.br/beleza/cabelo-com-frizz-e-quebra-finalizador-de-r-2990-promete-selar-cuticulas-e-proteger-os-fios/"
+   "titulo": "Bumbum firme para o verão: conheça o procedimento estético usado por famosas",
+   "link": "https://www.folhavitoria.com.br/beleza/bumbum-firme-para-o-verao-conheca-o-procedimento-estetico-usado-por-famosas/"
   }
  ]
 }
