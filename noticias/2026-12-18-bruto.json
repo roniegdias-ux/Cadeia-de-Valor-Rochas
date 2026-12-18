@@ -1,0 +1,331 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-18T15:45:22.538810+00:00",
+  "janela_inicio": "2026-12-11T15:45:22.538810+00:00",
+  "fontes_tentadas": 18,
+  "fontes_com_erro": 0,
+  "itens_na_janela_dedup": 7,
+  "itens_novos": 1,
+  "descartados_filtro": 20,
+  "degradada": false
+ },
+ "log": [
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "url": "https://news.google.com/rss/search?q=%22rochas+ornamentais%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 18,
+   "na_janela": 8,
+   "relevantes": 4,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"setor de rochas\"",
+   "url": "https://news.google.com/rss/search?q=%22setor+de+rochas%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 3,
+   "relevantes": 3,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+granite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 2,
+   "relevantes": 2,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Sindirochas",
+   "url": "https://news.google.com/rss/search?q=Sindirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian quartzite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"dimension stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22dimension+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 2,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "url": "https://news.google.com/rss/search?q=%22m%C3%A1rmore+e+granito%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 9,
+   "na_janela": 1,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] quartzito exportação",
+   "url": "https://news.google.com/rss/search?q=quartzito+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Centrorochas",
+   "url": "https://news.google.com/rss/search?q=Centrorochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 7,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Abirochas",
+   "url": "https://news.google.com/rss/search?q=Abirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Vitória Stone Fair\"",
+   "url": "https://news.google.com/rss/search?q=%22Vit%C3%B3ria+Stone+Fair%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 3,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"pedras naturais\" exportação",
+   "url": "https://news.google.com/rss/search?q=%22pedras+naturais%22+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] rochas tarifa Estados Unidos granito",
+   "url": "https://news.google.com/rss/search?q=rochas+tarifa+Estados+Unidos+granito+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22natural+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 4,
+   "na_janela": 2,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[it] marmo granito Brasile",
+   "url": "https://news.google.com/rss/search?q=marmo+granito+Brasile+when%3A30d&hl=it&gl=IT&ceid=IT:it",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[es] \"rocas ornamentales\" Brasil",
+   "url": "https://news.google.com/rss/search?q=%22rocas+ornamentales%22+Brasil+when%3A30d&hl=es-419&gl=AR&ceid=AR:es-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 10,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  }
+ ],
+ "itens": [
+  {
+   "titulo": "On the market: Pecatonica home has Brazilian granite countertops - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUVjM28xX2JfWVlTOF9VWFlfSGxBY3dvQlVaWkIyVGFJQmZHcjhwMzltR284ZXlySlRMcFU5c3lvTERQNWhVNzVERlljbkdST2phamxGSVlYblk0RTJiSHpUbnNaNDZLb1h2OWlnWmhfVUlaRS1lWGZfRkVsX1Y0cDNIbHJaQVVPMmtNMFVNaFd5cG5tYWFBc251WHYxb3Q1WEQxWkN1ZnNPQXc?oc=5",
+   "publicado": "2026-12-18T10:02:11+00:00",
+   "resumo": "On the market: Pecatonica home has Brazilian granite countertops &nbsp;&nbsp; Yahoo",
+   "veiculo": "Yahoo",
+   "relevancia": "composto:granite+countertops",
+   "elos_pre": [
+    "E3"
+   ],
+   "chave": "on the market pecatonica home has brazilian granite countertops",
+   "fontes": [
+    "GN[en] \"Brazilian granite\""
+   ]
+  }
+ ],
+ "descartados_filtro": [
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "titulo": "Edital de Convocação – Assembleia Geral Ordinária – Sindicato dos Trabalhadores nas Indústrias da Construção Civil, do Mobiliário, Indústrias de Serrarias, Carpintarias, Tanoarias, Madeiras Compensadas e Laminadas, Aglomerados de Chapas de Fibras - Testo Notícias",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPX3RSeFFTUnN3VS1MWjJDb2NsRnVqUjFQdFFxeGxNa21obUl2aElnazdGVUpDZDRZc1dOVjRtTU5rWDdvVXRDdE0ybnNsOTdtY2NEczFwRk9PZFRtWHVaN01INEZEUllJTXdIakpkblQ0QmJ1MjZnem9Wa25XU0FoaUw4Y0RVSkcyTXFtbEdUSWVaN1BSa1pyTHdYSXRpU2J1UE9oenUyZEVLemtCN3R0NTEwX3BVM3pYdTRZWC1iOXQtdWtPM2RRdnBnN2NVQnhvcVBSTk0xV25na0dkUU9vSjB0TzY0TUoxd3cxblhOQjY3c01YM1VTaFZJbTluV1pSMmR5STUxb04wck5wOTdzNkVveDR4ajl2cml5Y3ZJeXVxa2R4b3pTYUFtRTNUMW53NlRGcFdnZm1RQzlOQzJWWDdjQXFiQQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "MATO GROSSO | Projeto de lei inclui a mineração no Fundo Estadual de Transporte e Habitação - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVZ4dHRKZU5EZW5teHR3WUNtb2tLaHF5NWttalNyWEZqV1YyOWUtdkJoZWF0ZHByakM3a3RDLThsLUZtVGxLQ3h0LXltNU5zQktSVlo0WFh3a3RnSk14NFBTRDhEVW9udUpMcjFHdEhmdTltME5UWTVOVTRqN2hUTmw1aHpIM3RGZzhqR1hDMVMtTDdlbDFjR1QtT1dpZnVXSldRaHNUR05aYlNOTjlBbHlBS0NmUQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "\"Não adianta acabar uma FIOL e não ter o porto\", alerta Walter Pinheiro sobre integração logística e Porto Sul - Classe Politica",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVppX0ZMRWpKZUJxbFpHaktDM1RMRDhlWUtOWXRFY2U1Y05NZHlTeVRZV3RKdnd0X1lJR1dIUUg2NUk3Tjlzc2JvWUhjZ05hdkEtbVVleUNlR1pzS0I5dFZKbGZLSU9fTDRiMVJReUR6QmpwQ1RxTFVkX2ZyLVRCTzFmTVlIYklncU91bDJPdUF3YjktbnFVa3Atc2RWWkJINzRWWEdqWFBGdWJ4bWZZR2NvOFpJYzZfSW1hckw3RDVvVEg1Rlpjc21mNFJ2MHdNbEJXelAxR2sycG9hZ1E?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Pivetta envia projeto que cria contribuição sobre mineração em MT - CBN Cuiabá",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVjVQVTU3S2hrY2FydWg1MHItN3FKS2RMdG1XZTN4Y2dTVmJPX3AybmFaY0ZvLVNPR1ktbWxudEhEY054dmVxd3pvRTAxOUNITnRuV2tfOWRVb185N0lrYzJ1M0RwSE9sNGY1Vnl5SHB3LUhGOHl0dVIydmktR3BuTzRFN1ZWSTJ1M2FGVjlJb1dHckw2eEF0Sl9kc29WazF0VDVkVDM1RWQ3UQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Projeto sobre tributação do setor de Mineração em Mato Grosso começa a tramitar na Assembleia - Olhar Alerta",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVmlWUjhaYUNNLWZ4SXdOMXZrbGlfeVBjbWVsdW9GUEZOM3lVamlXQU9mYktiVXNubGxFeHJvOWgzRFVRWjlKX1V4SW9vc1pQN0hJNzN4NjBBQmYxVk1UUExFNmhBZFJkOXVMd2lTMFhsRHFEVTI5T0FST2loQ3dTSEFOM0hFak8zV1RQdWRuaWJiR281MUlUWEtRSlNaSDdGLS16N1RtZ3BOTTIxcUdDRFQ2UkQ5UnRuUmRpZWQzSWkzTV9Mb3hnOWFEZVluQ3Bjb2RVeA?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Da pedra, oportunidade: o que a Rochativa ensina ao Espírito Santo - Montanhas Capixabas",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzl3RTJOdzlveWV3U3N6blNmelJ3VVJfYWtJT09PbDFXSnozSmhXQjJVUVhkRmFqcWpMeEkwUWtUU0tMRmg5N2k3OXIzODRyY3lLNERYd21RWlo1ZEJ3TmkxTUFJdkMxLTM2NURTS2N3cVI5U3otT0UzcjBCS0RPNVFoTzBod0RqX0lDaTNqbjJ5UmNrTWJhcXlWZWZjNmtZNzFLRU1B?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Obras de duplicação geram interdição de Norte a Sul da BR-101 no ES - Folha Vitória",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDFOUllHbnhHMUt5U1FsQ04ybHpnSjJHWUgwbmxPQWxoU2Q3TGJjWVpIX3M4azZHTUIzLUVfNGJhck1aaE40NnlLR3VINlRrUkF6SnJZZi1YX1NnLURWVG9JUVRFOWZrWWlRaUxpSFVQVGZNQUlnZUhqaktZVEdNTmpuNkxaclZZU3M1c3RBdkZ5Ymc3WWd1cEI4bHloelE1MHFGVTAwWTZXZ2xlVnc?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Procurando emprego? Sine de Cachoeiro oferece novas oportunidades - Aqui Notícias",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3RKdG05RlNTOWN2NDE3N2JOeDgxUkJUV2RmYWNiUExfc3FQcHpxQ2kyV3NGNkRxeEZpbWQxWWRQZ3JQZ1AwbUJDX0ZJempSOXVqNVFkOXJKU19KeDFMWkcwZTlKYUw4bEk1UzF2S1VOQUh6NUZ3aERTVUhfUE9aV2hIazNhYnhLTjFDVW9PVElPa2RjSW90QVpBbENQNGs?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "titulo": "Pyroxenite Market Size, Share & Forecast 2036 - Fact.MR",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSThwZDlnMTZQNUIwNVowNnlVU0cxWUM3N2hPXzNyZjR0T2dJUlE1aUJLS1lBamhpU2FHX0wyWGRSVFg1R3VwSVZHZnZXV2czcDNqU2xMeWtkVWc?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "titulo": "A Legacy Carved in Stone: Antolini Turns 70 - Floor Covering Weekly",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzZpM0xLdnVkSkVIMlRFcWpMR1ZybGtDS2M0bVM5bEdadlBQS0diY19TQ1Q0dVhQQ1lTUlczZGNnOEMxN2g4aTZPWlotX2tmMTcxN19xdFEtWWFIbFJqM182R0k4NXlwc2N1S0J0TDVLOHJfWHVmZVNhdmxuTnNKSXBlcG5kWkt3cXQ2NlJKcjVFaUJaYndIQW5sTmc5UQ?oc=5"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "IVV/Cetaf entra no top 15 do ranking nacional de basquete de base",
+   "link": "https://www.folhavitoria.com.br/esportes/ivv-cetaf-entra-no-top-15-do-ranking-nacional-de-basquete-de-base/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Show de Ludmilla no ES é adiado para março de 2027",
+   "link": "https://www.folhavitoria.com.br/agenda-de-eventos/show-de-ludmilla-no-es-e-adiado-para-marco-de-2027/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Incêndio atinge sede do Conselho Regional de Medicina em Vitória",
+   "link": "https://www.folhavitoria.com.br/cotidiano/incendio-atinge-sede-do-conselho-regional-de-medicina-em-vitoria/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Quem é Eduarda Braum? Capixaba conquista 2º lugar em A Fazenda 18",
+   "link": "https://www.folhavitoria.com.br/cultura/famosos/quem-e-eduarda-braum-capixaba-conquista-2o-lugar-em-a-fazenda-18/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Apex e Fernando Cinelli avaliam decisão da Justiça sobre recuperação judicial",
+   "link": "https://www.folhavitoria.com.br/economia/apex-e-fernando-cinelli-avaliam-decisao-da-justica-sobre-recuperacao-judicial/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Pazolini anuncia ex-prefeito de Linhares para Secretaria de Recuperação do Rio Doce",
+   "link": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-ex-prefeito-de-linhares-para-secretaria-de-recuperacao-do-rio-doce/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Carnaval de Vitória: interdição no Sambão do Povo começa neste sábado",
+   "link": "https://www.folhavitoria.com.br/carnaval/carnaval-de-vitoria-interdicao-no-sambao-do-povo-comeca-neste-sabado/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Caso Apex: da crise de quase R$ 1 bi à recuperação judicial; entenda o que aconteceu",
+   "link": "https://www.folhavitoria.com.br/economia/caso-apex-da-crise-de-quase-r-1-bi-a-recuperacao-judicial-entenda-o-que-aconteceu/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Superesportivo chinês supera Porsche e bate recorde na Alemanha",
+   "link": "https://www.folhavitoria.com.br/folha-motor/denza-z-racing-supera-porsche-recorde-nurburgring/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Sicoob chega a 100% dos municípios do ES e reforça aposta no atendimento presencial",
+   "link": "https://www.folhavitoria.com.br/economia/sicoob-chega-a-100-dos-municipios-do-es-e-reforca-aposta-no-atendimento-presencial/"
+  }
+ ]
+}
