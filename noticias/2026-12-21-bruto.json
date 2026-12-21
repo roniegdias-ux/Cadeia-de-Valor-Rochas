@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-21T18:56:17.590207+00:00",
+  "janela_inicio": "2026-12-14T18:56:17.590207+00:00",
+  "fontes_tentadas": 18,
+  "fontes_com_erro": 0,
+  "itens_na_janela_dedup": 6,
+  "itens_novos": 1,
+  "descartados_filtro": 19,
+  "degradada": false
+ },
+ "log": [
+  {
+   "fonte": "GN[pt] \"setor de rochas\"",
+   "url": "https://news.google.com/rss/search?q=%22setor+de+rochas%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 9,
+   "na_janela": 4,
+   "relevantes": 4,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "url": "https://news.google.com/rss/search?q=%22rochas+ornamentais%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 19,
+   "na_janela": 7,
+   "relevantes": 2,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] quartzito exportação",
+   "url": "https://news.google.com/rss/search?q=quartzito+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 2,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Sindirochas",
+   "url": "https://news.google.com/rss/search?q=Sindirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"pedras naturais\" exportação",
+   "url": "https://news.google.com/rss/search?q=%22pedras+naturais%22+exporta%C3%A7%C3%A3o+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+granite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 2,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"Brazilian quartzite\"",
+   "url": "https://news.google.com/rss/search?q=%22Brazilian+quartzite%22+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 1,
+   "relevantes": 1,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "url": "https://news.google.com/rss/search?q=%22m%C3%A1rmore+e+granito%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 8,
+   "na_janela": 1,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Centrorochas",
+   "url": "https://news.google.com/rss/search?q=Centrorochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 5,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] Abirochas",
+   "url": "https://news.google.com/rss/search?q=Abirochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Vitória Stone Fair\"",
+   "url": "https://news.google.com/rss/search?q=%22Vit%C3%B3ria+Stone+Fair%22+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "url": "https://news.google.com/rss/search?q=%22Cachoeiro+de+Itapemirim%22+rochas+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 2,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[pt] rochas tarifa Estados Unidos granito",
+   "url": "https://news.google.com/rss/search?q=rochas+tarifa+Estados+Unidos+granito+when%3A30d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"dimension stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22dimension+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[en] \"natural stone\" Brazil",
+   "url": "https://news.google.com/rss/search?q=%22natural+stone%22+Brazil+when%3A30d&hl=en-US&gl=US&ceid=US:en",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 3,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[it] marmo granito Brasile",
+   "url": "https://news.google.com/rss/search?q=marmo+granito+Brasile+when%3A30d&hl=it&gl=IT&ceid=IT:it",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 1,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "GN[es] \"rocas ornamentales\" Brasil",
+   "url": "https://news.google.com/rss/search?q=%22rocas+ornamentales%22+Brasil+when%3A30d&hl=es-419&gl=AR&ceid=AR:es-419",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 0,
+   "na_janela": 0,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  },
+  {
+   "fonte": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/feed/",
+   "http": 200,
+   "tentativas": 1,
+   "itens_totais": 10,
+   "na_janela": 10,
+   "relevantes": 0,
+   "sem_data": 0,
+   "erro": null
+  }
+ ],
+ "itens": [
+  {
+   "titulo": "Exportações de rochas naturais brasileiras sobem 2% em 2026 - Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVlRDZnR3dkRCT01EZ1BDNGR3dkRtaUFDQ1ppUkduZmUtTS1xV09kc2tPT3lQSUJ4MmxiODhYdWl1TGJZYkN4ZkprYVJFVzR6MFVEMlRVUEktTTFjSzRLdHpUUERzRmVwMHp4a3BPd01PZ0llRVRsMFZTMVN4bVdiY3VNNElaS211NjBHaExlRzZibVNnOHptRXZCRG1tZzZsbFpSUE1yR1Jldjh2Z3NqdnRzRzVoay1ncWd1RUQ1Vm9XeXpz0gHTAUFVX3lxTE1lTXpidkZwTTA0ZXlUc2x5N1hqYWtMTk1majItQnlrdjVhNnBwUDdORlNzS3JqUmRVbVhucVA5VThxZ0trM1NfTjVvcnZ3NEFQdlY1amNzQm5lc2xQOGdrV1BCZ1FWQXBzMHBqc2NjZlhCSk9ZWnAxUUQzS3JvbFdsN1A2WDhUS2tGTWF6M1R5NlRadUVyMmZ3djlCbDJSQ0RJSHZ2bE10SlRrZFBlcDJ6ckdfcGJEbWJRS3ptSHhqQ2xjOXMtbjJKd19wVXpMbU92UUE?oc=5",
+   "publicado": "2026-12-21T13:43:05+00:00",
+   "resumo": "Exportações de rochas naturais brasileiras sobem 2% em 2026 &nbsp;&nbsp; Valor Econômico",
+   "veiculo": "Valor Econômico",
+   "relevancia": "forte:exportações de rochas",
+   "elos_pre": [
+    "E6"
+   ],
+   "chave": "exportacoes de rochas naturais brasileiras sobem 2 em 2026",
+   "fontes": [
+    "GN[pt] \"pedras naturais\" exportação",
+    "GN[pt] \"setor de rochas\"",
+    "GN[pt] Sindirochas",
+    "GN[pt] quartzito exportação"
+   ]
+  }
+ ],
+ "descartados_filtro": [
+  {
+   "fonte": "GN[pt] \"mármore e granito\"",
+   "titulo": "Edital de Convocação – Assembleia Geral Ordinária – Sindicato dos Trabalhadores nas Indústrias da Construção Civil, do Mobiliário, Indústrias de Serrarias, Carpintarias, Tanoarias, Madeiras Compensadas e Laminadas, Aglomerados de Chapas de Fibras - Testo Notícias",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPX3RSeFFTUnN3VS1MWjJDb2NsRnVqUjFQdFFxeGxNa21obUl2aElnazdGVUpDZDRZc1dOVjRtTU5rWDdvVXRDdE0ybnNsOTdtY2NEczFwRk9PZFRtWHVaN01INEZEUllJTXdIakpkblQ0QmJ1MjZnem9Wa25XU0FoaUw4Y0RVSkcyTXFtbEdUSWVaN1BSa1pyTHdYSXRpU2J1UE9oenUyZEVLemtCN3R0NTEwX3BVM3pYdTRZWC1iOXQtdWtPM2RRdnBnN2NVQnhvcVBSTk0xV25na0dkUU9vSjB0TzY0TUoxd3cxblhOQjY3c01YM1VTaFZJbTluV1pSMmR5STUxb04wck5wOTdzNkVveDR4ajl2cml5Y3ZJeXVxa2R4b3pTYUFtRTNUMW53NlRGcFdnZm1RQzlOQzJWWDdjQXFiQQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "MATO GROSSO | Projeto de lei inclui a mineração no Fundo Estadual de Transporte e Habitação - Brasil Mineral",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVZ4dHRKZU5EZW5teHR3WUNtb2tLaHF5NWttalNyWEZqV1YyOWUtdkJoZWF0ZHByakM3a3RDLThsLUZtVGxLQ3h0LXltNU5zQktSVlo0WFh3a3RnSk14NFBTRDhEVW9udUpMcjFHdEhmdTltME5UWTVOVTRqN2hUTmw1aHpIM3RGZzhqR1hDMVMtTDdlbDFjR1QtT1dpZnVXSldRaHNUR05aYlNOTjlBbHlBS0NmUQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Projeto sobre tributação do setor de Mineração em Mato Grosso começa a tramitar na Assembleia - Olhar Alerta",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVmlWUjhaYUNNLWZ4SXdOMXZrbGlfeVBjbWVsdW9GUEZOM3lVamlXQU9mYktiVXNubGxFeHJvOWgzRFVRWjlKX1V4SW9vc1pQN0hJNzN4NjBBQmYxVk1UUExFNmhBZFJkOXVMd2lTMFhsRHFEVTI5T0FST2loQ3dTSEFOM0hFak8zV1RQdWRuaWJiR281MUlUWEtRSlNaSDdGLS16N1RtZ3BOTTIxcUdDRFQ2UkQ5UnRuUmRpZWQzSWkzTV9Mb3hnOWFEZVluQ3Bjb2RVeA?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Fethab da mineração põe custo do ouro e manutenção das rodovias em debate - JBNEWS",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcF9vbDB2amMwbDRRckZUdHNTeGJxdlhaV19XTC1JOWdHMF9rY0Y2c2dQUTFobkNXNU1EYTBIWU5nRHZueWlZakttamp2bzRXODJ3SkF1Mm02UU16bU1kWU9wY0ZORWZpd1dGQXhkMC1WQkhOV056clFNQlVBcFRQZmJZU0NTaW4zOHdKcTVyNFVSd3NUc05vVlFWMnQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Entidade pede retirada de novo imposto e teme crise no setor de mineração em MT - Gazeta Digital",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMjlJMG9aRDJJWmxwa2NYU0NGbEx5YVlmYm1CTWpmZm5scGQwSGxrRGZTb2Vpd0JhLVowVkhOMU9mbVJ1MGppUFowSnRxdmJlQURTTDdnaXpRVEp2U01UbVNnQjJHS1BYdmY4OVVVTGxMT1FPVjRsYl9ZN1ZJbm5EeWdvN3ZyMUNld2tUbFRrSVVIVWliakFUc1FYdk5fQmZQY0NmQURpdWdhUi1HS1pSUW04cHM3YkpHSlRJdXdaWmpYS1lSMG1DYlJLTXg3Q1dGQXNFUGtKbTlLYWc4?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"rochas ornamentais\"",
+   "titulo": "Russi descarta votar Fethab da mineração em MT neste ano - Gazeta Digital",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUEzS0pyajlpZXlyYk13LTh2czNETnBuTDFKZDJhYXhyMVFvZkdMb3BVaWVfaHNLWXJvNVJPT1JxLWZJTlQ1VHBhUjJFYm5vdndkUGR5eFhHODNxb29rMFEzclktV0NZREFHV01jbzJiNnBwSGxUNjhieXgtZ3hrbWFYaEI0dVVqbWI5WlhXcmw3ZzdMWmRla1kwcXNFMU1rS3RSYy12N3VZX2wtdkhlVW9lMjdLOGtpYUY2ZHpn?oc=5"
+  },
+  {
+   "fonte": "GN[en] \"Brazilian granite\"",
+   "titulo": "Phoenix Suns at Milwaukee Bucks odds, picks and predictions - Rockford Register Star",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjZ1Z0dGRWx1OEtELVQ1ZngzN1RVc2drT0dkdGwwa0hMNV9iNlhQV3RKMVAwVFF2b3dESmVnRTV2Ylk5UndkZVJZNXFzaTY2amdkdzdHaU1BLTl4cW9Ub0NpT01PN2ZZdmh3WWk0WjlqRlJReUZLc2s3YTgxdm9FNUNaNGdJNGNQdTZSVlB4UVpWNS1xTXlBSy1lc2lBQXhMVWdIU2FKVQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Temporal derruba paredes e teto do Aeroporto de Cachoeiro de Itapemirim; veja VÍDEO - G1",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM2RUSDJJTnhEUUFiUU51UnU4WFlya1dudXVwdGF0M1VxazFYT25IUzV0elF0NkZxbm1wTGduUkRxOU9PSEdMZnZXaHUybmFBWTBqRTUzeTJtUmJiNVk5RGtUY3lqNVVWOUEwZ2ZJOTAtcW9FOEpDRnRwMTVWdkVNdDdMdWI2OU9qTXhfTU0tVWhBNm0tQnVmd1JoOThoSDdzS2s4ZUVXclZIZTgxbHp5MG1EeTRBMDUzYU1pdWtYbjVlcy0yTENXNFFGaGpIcFhkSlRWcno1WlZRUU12aFpjLXg3NGcyUHU40gH3AUFVX3lxTE96RXZHUkZfclh0WkVkUXQ2NW1EcFUxbXA4Q0pvd3JESHJGWDUzU0t4azFoMjh2ejNueUF5c1Y2V19JVXp4Uzd1bEpHbjItNzdkVVpQTnU5ZXBTSkhNbjNKb1Rjc1FPOXFuNWJGbzA3UEJkVkVUWGlHMDc2RjZDWGZCWVl0RjJwZ2Y1Z3RkR05WU3lpYmhqLW9RNDY5M3I3MW5CRC15V2l0U08yZWRGcC1tbDJBVEpxRXZDNnpnbHE1cWxQZkZmc0FGT3Y3cVdacjdiRDY1dmNZMDE3WnJ2YWZWd3VuelBMX1FIejRaZXBydDNETzBYdDQ?oc=5"
+  },
+  {
+   "fonte": "GN[pt] \"Cachoeiro de Itapemirim\" rochas",
+   "titulo": "Procurando emprego? Sine de Cachoeiro oferece novas oportunidades - Aqui Notícias",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3RKdG05RlNTOWN2NDE3N2JOeDgxUkJUV2RmYWNiUExfc3FQcHpxQ2kyV3NGNkRxeEZpbWQxWWRQZ3JQZ1AwbUJDX0ZJempSOXVqNVFkOXJKU19KeDFMWkcwZTlKYUw4bEk1UzF2S1VOQUh6NUZ3aERTVUhfUE9aV2hIazNhYnhLTjFDVW9PVElPa2RjSW90QVpBbENQNGs?oc=5"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Avenida na Serra terá interdições no trânsito nesta terça; veja trecho",
+   "link": "https://www.folhavitoria.com.br/transito/avenida-na-serra-tera-interdicoes-no-transito-nesta-terca-veja-trecho/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "A coluna descobriu tudo: veja valor de rombo e por que Shakira não deve mesmo fazer show no ES",
+   "link": "https://www.folhavitoria.com.br/cultura/a-coluna-descobriu-tudo-veja-valor-de-rombo-e-por-que-shakira-nao-deve-mesmo-fazer-show-no-es/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Pudim napolitano fácil: o truque para fazer 3 camadas perfeitas sem usar o forno",
+   "link": "https://www.folhavitoria.com.br/gastronomia/receitas/pudim-napolitano-facil-o-truque-para-fazer-3-camadas-perfeitas-sem-usar-o-forno/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+   "link": "https://www.folhavitoria.com.br/politica/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Bolsa Família vai aumentar em 2027? Veja qual será o valor do benefício",
+   "link": "https://www.folhavitoria.com.br/economia/bolsa-familia-vai-aumentar-em-2027-veja-qual-sera-o-valor-do-beneficio/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Procurando emprego? Sines da Grande Vitória têm 2.731 vagas nesta semana",
+   "link": "https://www.folhavitoria.com.br/trabalho/procurando-emprego-sines-da-grande-vitoria-tem-2-731-vagas-nesta-semana/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Pix vai mudar em 2027: precisa recadastrar a chave? Tire suas dúvidas",
+   "link": "https://www.folhavitoria.com.br/economia/pix-vai-mudar-em-2027-precisa-recadastrar-a-chave-tire-suas-duvidas/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "5 entradas de Natal para fazer no dia 23 e tirar trabalho da ceia do dia 24",
+   "link": "https://www.folhavitoria.com.br/gastronomia/receitas/5-entradas-de-natal-para-fazer-no-dia-23-e-tirar-trabalho-da-ceia-do-dia-24/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Esmalte intacto no verão: 7 truques para evitar que as unhas descasquem",
+   "link": "https://www.folhavitoria.com.br/beleza/esmalte-intacto-no-verao-7-truques-para-evitar-que-as-unhas-descasquem/"
+  },
+  {
+   "fonte": "Folha Vitória",
+   "titulo": "Sete projetos criados por jovens da periferia avançam para incubação em Vitória",
+   "link": "https://www.folhavitoria.com.br/cultura/sete-projetos-criados-por-jovens-da-periferia-avancam-para-incubacao-em-vitoria/"
+  }
+ ]
+}
