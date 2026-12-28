@@ -246,6 +246,22 @@ KW  - E9
 ER  - 
 
 TY  - JOUR
+TI  - A STUDY ON MECHANICAL PROPERTIES OF CONCRETE ON PARTIAL REPLACEMENT OF FINE AGGREGATE WITH COPPER AND SAND WITH GRANITE POWDER
+AU  - PARISA NAVEEN KUMAR
+AU  - M.VENKATA KRISHNA
+AU  - T. SURESH
+PY  - 2026
+JO  - Zenodo (CERN European Organization for Nuclear Research)
+DO  - 10.5281/zenodo.25684628
+UR  - https://doi.org/10.5281/zenodo.25684628
+AB  - Concrete is the most popular building material in the world. It is the most consumable material after water. Concrete is a mixer of binding material, fine aggregate, coarse aggregate and water. Generally Ordinary Portland Cement (OPC) is used as a binding material, Hard Broken Granite (HBG) stone is used as a coarse aggregate and River sand has been the most popular choice for the fine aggregate component of concrete in the past, but overuse of these materials has led to environmental concerns, the depleting of securable Natural resource deposits and a concomitant price increase in the material. As environmental and cost concerns Industrial waste or industrial by products can be used as a partial or full replacement of natural resources. The present, study concerns with the partial replacement of fine aggregate in conventional concrete. The reduction in the sources of natural sand and the requirement for reduction in the cost of concrete production has resulted in the increased need to identify substitute material to sand as fine aggregates in the production of concrete. Various type of materials can be used for replacement in fine aggregate. In which, some of the materials are Copper slag, Granite powder, Granulated blast furnace slag, Washed bottom ash, Quarry dust, Foundry sand, Spent fire bricks, Sheet glass powder, Construction and demolition waste, etc. In present study copper slag and granite powder can be used as a partial replacement of sand. Granite stone powder, a by-product from the cutting process of granite stone used for flooring is one of such materials. Copper slag is a by-product obtained during the matte smelting and refining of copper. The reduction in waste generation by manufacturing value-added products from the granite stone waste will boost up the economy of the granite stone industry. The utilization of granite powder and copper slag in high performance concrete could turn this waste material into a valuable resource with the added benefit of preserving environment. At the same time Copper slag possesses mechanical and chemical characteristics that qualify the material to be used in concrete as a partial replacement or as a substitute for fine aggregates since it is available in large quantity from the world copper industry. In recent days there were also been many attempts to use Fly Ash, an industrial by product as partial replacement for cement to have higher workability, long term strength and to make the concrete more economically available. Here it was attempted the use of Pozzolana Portland Cement (PPC) instead of Ordinary Portland Cement (OPC). This present work is also an attempt to use Granite powder and Copper slag as partial replacement for Sand in M25 grade concrete. Attempts have been made to study the properties of concrete and some properties of Granite powder and Copper slag, their suitability of those properties to enable them to be used as partial replacement materials for sand in concrete.
+KW  - E1
+KW  - E6
+KW  - E7
+KW  - E8
+ER  - 
+
+TY  - JOUR
 TI  - A Scientometric and Comprehensive Review of Utilization of Industrial Waste Materials in Composites for Wind Turbine Blade Applications
 AU  - Pinkesh Kumar Sharma
 AU  - Amar Patnaik
@@ -1288,6 +1304,18 @@ KW  - E9
 ER  - 
 
 TY  - JOUR
+TI  - Assessment of the Geological and Engineering Characteristics of the Farzaneh Dimension Stone (Commercial Granite), Taybad, NE Iran
+AU  - Seyed Mohammad Hashemi
+PY  - 2026
+JO  - Stone and Construction Materials
+DO  - 10.82990/stcm.2026.1252258
+UR  - https://doi.org/10.82990/stcm.2026.1252258
+AB  - The Farzaneh dimension-stone quarry, located in Taybad County, Khorasan Razavi Province, is an ornamental-stone resource with exploitation potential in eastern Iran. The stone is commercially marketed as “Orange Granite”; however, borehole logs describe the drilled lithology as quartz monzonite. Because quantitative modal Q-A-P data are not available, “granite” is used here in the commercial dimension-stone sense, whereas quartz monzonite is retained for the logged lithology. This study evaluates the stone's geological, petrographic, geochemical, physical, and mechanical characteristics, as well as the structural conditions that influence extraction. Field investigations, geological mapping, joint surveys, exploratory drilling, petrographic studies, X-ray diffraction (XRD) and X-ray fluorescence (XRF) analyses, and physical and mechanical tests were integrated. The rock is composed mainly of quartz, alkali feldspar, plagioclase, and biotite and has a coarse-grained phaneritic texture, locally with a weak porphyritic character. The tested engineering sample has water absorption of 0.30%, density of 2.69 g/cm³, porosity of 1.23%, and uniaxial compressive strength of 758 kgf/cm² (approximately 74.3 MPa). Water absorption and density meet the corresponding ASTM C615/C615M-23 criteria, whereas the measured compressive strength is below the 131 MPa requirement; full ASTM conformity therefore cannot be claimed from the available dataset. Joint surveys and boreholes indicate locally favorable rock-mass continuity and spacing within the investigated quarry faces. The integrated results support the potential of the Farzaneh stone as a dimension-stone resource, subject to additional standardized mechanical testing and site-specific extraction trials.
+KW  - E1
+KW  - E7
+ER  - 
+
+TY  - JOUR
 TI  - Assessments of the Impact of Table Rotation Counts and Accessory Weights on the Rotary Platform Abrasion Test of Cladding Stones
 AU  - Sefer Beran Çelik
 AU  - Kazim Gireson
@@ -1470,6 +1498,23 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Benchmarking of Unsupervised Anomaly Detection Algorithms for Vibration-Based Condition Monitoring of Industrial CNC Machines
+AU  - Rodrigo F. C. Ribeiro
+AU  - Pedro M. B. Torres
+AU  - Geoffrey O. T. Spencer
+AU  - Armando Ramalho
+AU  - Fernando Sousa
+AU  - Fernando J. G. Pereira
+AU  - Rui M. L. Guerreiro
+PY  - 2026
+JO  - Machines
+DO  - 10.3390/machines14121518
+UR  - https://doi.org/10.3390/machines14121518
+AB  - The application of Artificial Intelligence to industrial condition monitoring is often constrained by the limited availability of labeled anomaly data and historical failure records. This study presents a comparative benchmarking of 13 unsupervised anomaly detection algorithms for vibration-based condition monitoring of industrial CNC machines, with particular focus on spindle motors of ornamental stone cutting machines. The datasets were constructed via the acquisition of vibration signals from sensors installed on the machine’s spindle motor, sampled at a frequency of 50 kHz under normal operating conditions. The methods evaluated include deep learning architectures such as autoencoders, recurrent neural networks, and Transformer-based models, as well as probabilistic and statistical approaches, including COPOD (Copula-Based Outlier Detection), ECOD (Empirical Cumulative Distribution-based Outlier Detection), and HBOS (Histogram-Based Outlier Score). The comparison focuses on the behaviour and statistical characteristics of the anomaly scores generated by the different algorithms, together with their observed training and inference times. Since no labelled fault or anomaly data were available, the study does not assess detection accuracy or the ability of the models to identify specific failure conditions. Instead, it investigates how different unsupervised approaches characterize vibration data acquired during normal machine operation and examines the differences in their score distributions and computational requirements. The results provide an experimental basis for comparing unsupervised anomaly detection methods in an industrial CNC condition-monitoring context and highlight the methodological and computational considerations involved in their application to real-world vibration data. Furthermore, a vibration-based condition monitoring module has been implemented within the machine controller. Vibration severity is assessed in real time using a traffic-light-style indicator based on criteria defined in the ISO/TR 17243-1 standard independently of the anomaly detection algorithms evaluated.
+KW  - E7
+ER  - 
+
+TY  - JOUR
 TI  - Beneath the Surface: An Analysis of the Role of Marble Waste Aggregate in Enhancing the Strength and Corrosion Resistance of Reinforced Concrete
 AU  - Amira A. Shereiqi
 AU  - Khalifa Saif Al-Jabri
@@ -1598,6 +1643,21 @@ KW  - E1
 KW  - E6
 KW  - E7
 KW  - E8
+KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - Caracterização petrográfica, geoquímica e tecnológica de quartzitos de Santana do Acaraú (CE) e suas implicações para uso como rocha ornamental: Petrographic, geochemical, and technological characterization of quartzites from Santana do Acaraú (CE) and their implications for use as dimension stone
+AU  - Nathalia Germana Costa Barbosa
+AU  - Joel Pedrosa Sousa
+AU  - Luiza Suerlange Araújo dos Santos
+AU  - Fátima Andréa Lima Girão
+AU  - Antonio Leal Neto
+AU  - Irani Clezar Mattos
+PY  - 2026
+JO  - Geociências
+UR  - https://www.periodicos.rc.biblioteca.unesp.br/index.php/geociencias/article/view/20104
+AB  - The use of quartzites as ornamental stone has grown due to their mechanical resistance and aesthetic value, however, their durability can be compromised by mineralogical alteration processes and microfracturing. This study aims to characterize quartzites extracted from the Serra do Mucuripe, in the northwest of the state of Ceará, in order to understand the processes associated with the development of pathologies and their implications for ornamental use. Four samples representing different processing conditions and alteration were analyzed using optical petrography, X-ray diffraction (XRD), X-ray fluorescence (XRF), ICP-OES, scanning electron microscopy with EDS, and determination of physical indices. The petrographic results indicate a granoblastic texture with a predominance of quartz (86-92%) and the presence of talc as an accessory mineral. Microfractures are filled with talc and micaceous minerals. Geochemical analyses show a composition dominated by SiO₂ (91-97%). SEM-EDS revealed inclusions of Fe, Ti, and Ni oxides and aluminosilicate phases. Physical indices demonstrated low porosity (0.44%) and low water absorption (0.16%). Although quartzites exhibit favorable physical properties, their use requires preventive measures, such as waterproofing and control of processing methods, to minimize the development of pathologies and ensure greater durability as ornamental stone.
 KW  - E11
 ER  - 
 
@@ -2031,6 +2091,19 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Current state of the problem of early radiation diagnosis of pulmonary silicosis(literature review)
+AU  - Viktoria K. KUDRYAVTSEVA
+AU  - Ilya P. Petrov
+PY  - 2026
+JO  - Tambov Medical Journal
+DO  - 10.20310/2782-5019-2026-8-3-52-66
+UR  - https://doi.org/10.20310/2782-5019-2026-8-3-52-66
+AB  - Silicosis remains one of the significant occupational lung diseases. The emer-gence of high-intensity production and processing of artificial stone returned the problem of early detection of the disease to the center of interdisciplinary discussion of occupational pathologists, pulmonologists and radiologists. Purpose. Assess the current state of early ra-diation diagnosis of silicosis, assess the possibilities of X-ray and high-resolution computed tomography (HRCT), determine the directions for optimizing screening. Materials and methods. Publications in PubMed, RSCI and eLibrary were searched. Reviews and original articles were included, international and domestic experience were compared, the search depth was 15 years. Results. Review radiography retains its value as a mass standardized screening method, however, with minimal nodular and interstitial changes, its sensitivity is limited. KTVR more accurately detects early changes, characterizes their distribution and morphology, and helps differential diagnosis. Aggressive forms of silicosis in the treatment of artificial stone, the risk of progression after the cessation of exposure, the need for risk-oriented screening and the auxiliary role of artificial intelligence are clearly emphasized. Conclusion. The key challenge is building a rational multi-level diagnostic algorithm. Radi-ography remains the primary screening link, and HRCT should be used earlier in high-risk workers with questionable or negative radiological findings. Standardization of description, prospective evidence on prognostic significance of early CT features, and interdisciplinary interpretation are needed.
+KW  - E1
+KW  - E9
+ER  - 
+
+TY  - JOUR
 TI  - DEVELOPMENT OF EARLY-STRENGTH GEOPOLYMER COMPOSITE USING WASTE MARBLE SLURRY AND DESERT SAND FOR ARID INFRASTRUCTURE
 AU  - Anuj Bind
 AU  - Sumaja Kolli
@@ -2273,6 +2346,19 @@ AB  - The pursuit of thermal comfort in buildings is one of the main sources of 
 KW  - E1
 KW  - E7
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Development of Eco-Friendly Precast Concrete Using Recycled Aggregates and Low-Carbon Cement Admixtures
+AU  - Kummara Siva Prasad
+PY  - 2026
+JO  - Research Square
+DO  - 10.21203/rs.3.rs-10086000/v1
+UR  - https://doi.org/10.21203/rs.3.rs-10086000/v1
+AB  - The construction industry is one of the main causes of global warming. However, a new type of “green” concrete could help reduce this problem and support a net-zero future. This study created eco-friendly precast concrete of M30 grade by replacing traditional materials with recycled waste and low-carbon options like LC³ (limestone calcined clay cement) and geopolymer binders. The results are good for the environment. By replacing up to 50% of natural stone with recycled materials, the concrete still has the same strength and durability as normal concrete. This method also reduces “embodied carbon,” which means the pollution created during manufacturing. At the same time, it helps save natural resources. The study shows that sustainable materials can be used in modern construction. It offers a practical way to support a circular economy, where waste is reused instead of thrown away. In simple words, this research suggests that future cities can be built using recycled materials without harming the Earth.
+KW  - E7
+KW  - E8
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -3133,6 +3219,17 @@ AB  - Cement production significantly contributes to greenhouse gas emissions an
 KW  - E7
 KW  - E8
 KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - El denominador decide qué significa el número (artículos 964–970) / The denominator decides what the number means (Articles 964–970)
+AU  - Juan Diego Vicente Gabancho
+PY  - 2026
+JO  - Zenodo (CERN European Organization for Nuclear Research)
+DO  - 10.5281/zenodo.25667362
+UR  - https://doi.org/10.5281/zenodo.25667362
+AB  - 117 de 414 trabajadores derivados tenían silicosis trabajando encimeras, casi todos de piedra artificial; 891 tamaños de efecto dieron una ventaja bilingüe de g = 0,06 que pasó a −0,08 al corregir el sesgo de publicación; en el 76,2 % de 6.369 celdas amazónicas subió la autocorrelación desde 2003; un gramo de NU-110 dio 7.140 m² de superficie BET; tras la primera fase chilena, las calorías «altos en» compradas cayeron un 23,8 %; el suicidio con arma bajó un 7,5 % en Indiana y un 13,7 % en Connecticut; Lost City ventea a 750–900 m fluidos de pH 9–11 tras enfriarse. Cada artículo enuncia un mecanismo con sus números y sus fuentes: qué se midió, qué cambió al medirlo y qué queda en pie. 117 of 414 referred workers had silicosis working benchtops, almost all engineered stone; 891 effect sizes gave a bilingual advantage of g = 0.06 that became −0.08 after correcting for publication bias; in 76.2 percent of 6,369 Amazon cells, autocorrelation rose since 2003; one gram of NU-110 gave 7,140 m² of BET surface; after the Chilean first phase, "high in" calories purchased fell by 23.8 percent; firearm suicide fell by 7.5 percent in Indiana and 13.7 percent in Connecticut; Lost City vents at 750–900 m fluids of pH 9–11 after cooling. Each article states a mechanism with its numbers and its sources: what was measured, what changed when it was measured, and what remains standing.
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -4573,6 +4670,7 @@ TI  - Global prevalence, severity, and determinants of engineered stone–associ
 AU  - Wilman Yesid Ardila Barbosa
 AU  - Hermes Ramón González Acevedo
 PY  - 2026
+JO  - Open Science Framework
 DO  - 10.17605/osf.io/zg65s
 UR  - https://doi.org/10.17605/osf.io/zg65s
 AB  - This project supports a systematic review and meta-analysis aimed at estimating the global prevalence, clinical severity, and occupational determinants of engineered stone–associated silicosis among exposed workers. The review will include occupational screening studies, cohort studies, surveillance studies, and other eligible observational designs. The protocol follows PRISMA-P, PRISMA 2020, and PRISMA-S guidance. Formal screening, data extraction, risk-of-bias assessment, and statistical analysis have not yet begun.
@@ -4753,6 +4851,18 @@ KW  - E6
 KW  - E7
 KW  - E8
 KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - INVESTIGATION OF THE RELATIONSHIP BETWEEN REBOUND NUMBER AND COMPRESSIVE STRENGTH IN WASTE MARBLE AGGREGATE CONCRETE
+AU  - Esra TUĞRUL TUNÇ
+PY  - 2026
+JO  - Zenodo (CERN European Organization for Nuclear Research)
+DO  - 10.5281/zenodo.25530431
+UR  - https://doi.org/10.5281/zenodo.25530431
+AB  - The Schmidt hammer is one of the most widely used tools for checking concrete quality in structures quickly and without damage. However, the conversion curves supplied with the device are based on concrete made with natural aggregates and may not give reliable results for concrete containing other aggregate types. Calcite-based aggregates obtained from marble waste differ from natural aggregates in surface hardness and particle shape, which raises the question of how well the rebound number reflects the strength of such concrete. In this study, rebound numbers measured with a Schmidt hammer on waste marble aggregate concrete specimens produced in the laboratory were compared with the compressive strengths of the same specimens. The test programme was limited to nine series formed by combining three water-to-cement ratios (0.20, 0.30 and 0.40) with three aggregate-to-cement ratios (1.2, 1.6 and 2.0). Measurements were taken on the side faces of 28-day cube specimens, which were then crushed to obtain their compressive strength. Compressive strength ranged between 19.8 and 37.5 MPa, and the water-to-cement ratio clearly had a stronger influence on strength than the aggregate-to-cement ratio. Simple regression relationships between rebound number and compressive strength were established for each water-to-cement group and compared with estimates from the standard conversion curve of the device. The study offers a practical assessment of the usability of the Schmidt hammer for waste marble aggregate concrete and highlights the need to interpret field readings through a calibration specific to this type of concrete.
+KW  - E8
+KW  - E9
 ER  - 
 
 TY  - JOUR
@@ -6182,6 +6292,16 @@ KW  - E11
 ER  - 
 
 TY  - JOUR
+TI  - Multiscale Material Flow Analysis and Life Cycle Assessment for Resource Efficiency and Circular Economy in the Ornamental Stone Industry in Brazil
+AU  - Claudio de Rosato
+PY  - 2026
+JO  - Zenodo (CERN European Organization for Nuclear Research)
+DO  - 10.5281/zenodo.25536936
+UR  - https://doi.org/10.5281/zenodo.25536936
+KW  - E8
+ER  - 
+
+TY  - JOUR
 TI  - Municipal Mining Inventories, 2001 to 2013 (SGM)
 AU  - Servicio Geológico Mexicano
 PY  - 2026
@@ -6690,6 +6810,20 @@ KW  - E2
 KW  - E7
 KW  - E8
 KW  - E9
+KW  - E11
+ER  - 
+
+TY  - JOUR
+TI  - Pedra Estrutural: pré-fabricação e pré-esforço, um sistema experimental para a Estrada da Graça
+AU  - Gabriela Madeira Biscotto
+PY  - 2026
+JO  - Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)
+UR  - https://hdl.handle.net/10216/179078
+AB  - The present dissertation has as its primary objective the experimental development of a prefabricated and prestressed limestone system, aiming to explore its viability and the potential advantages of reincorporating the structural use of stone in the national context. Given the current scenario of waste generated by Portugal's ornamental stone extractive industry and the environmental impact of the construction sector at a global level, one establishes the motif that anchors the purpose and relevance of this experiment. The research, of a theoretical-practical nature, goes through a historical framing of structural stone, extracting referential tools that inform the realisation of the practicalexperimental component. Therein, it explores the importance of a relearning and updating process of construction knowledge, not only from an environmental standpoint, but also from the perspective of maintaining cultural continuity in architecture. Subsequently, in reframing the focus to the Portuguese context, the distribution and production of the national stone quarries are analysed, and one identifies, in the disposal of the ornamental stone subsector, an opportunity to (re)use these massive limestone blocks found in spoil heaps for structural purposes. The experimental process is developed through a practical application to the collective housing project in Estrada da Graça, Setúbal, designed by Clanet&Brito, instituting a "laboratory" of experimentation. Its definition as a platform-project enables comparative analyses between limestone and concrete prefabrication, assessing, on this same basis, the merits and advantages of the model. Through its sequential stages of definition, deepening and refinement, the experimental process enables the exploration of the constructive and architectural qualities of the system, as well as its potential benefits in light of Portugal's extractive-productive context. From this perspective, the life cycle assessment results obtained indicate, within the acknowledged limitations, a potential reduction of 45% in the embodied carbon profile and 24% in grey energy when using the prefabricated limestone system. Without aiming to objectively prove the practical viability of the solution, this work establishes firm ground for reflection on the potential of reincorporating structural stone.
+KW  - E1
+KW  - E6
+KW  - E7
+KW  - E8
 KW  - E11
 ER  - 
 
@@ -7641,6 +7775,19 @@ KW  - E1
 KW  - E6
 KW  - E7
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - Resource Utilization of Marble Waste Residue
+AU  - Huang Jason
+PY  - 2026
+JO  - International journal of physics and energy
+DO  - 10.56028/ijpe.1.1.1015-1021.2026
+UR  - https://doi.org/10.56028/ijpe.1.1.1015-1021.2026
+AB  - The fabrication of natural marble generates a large amount of residual waste, since the yield of production being only about 50% of the world average. The indiscriminate piling and landfilling of these byproducts not only wastes the valuable mineral resource but also leads to various ecological problems, such as the pollution of soil and water, and dust. In the last ten years, a lot of efforts have been made both at home and abroad to study the resourceful utilization of marble waste. In this study, we review the literature from the past ten years. We first discuss the physical and chemical properties of marble residue, and then the application status and research progress are summarized in four main aspects: concrete and mortar, road subgrade and asphalt filler, ecological environment management, and decorative materials. Then, based on the four dimensions—disposal scale, technological maturity, and economic feasibility—a horizontal comparison and comprehensive assessment of each utilization route are performed. As well as ecological sustainability. In this study, we point out some of the most common deficiencies that can be observed in the literature concerning the monitoring of durability in the long term, the techniques of soil restoration, standard construction, or technological uses, and also propose some specific lines of future work. The purpose of the present review is to provide a theoretical basis and practical advice for the resource recovery of marble waste and to promote the ecological transition of the construction sector.
+KW  - E7
+KW  - E8
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -9692,6 +9839,23 @@ AB  - Abstract Ancient Romans exploited aesthetic natural stones from many sites
 ER  - 
 
 TY  - JOUR
+TI  - The practice of occupational epidemiology – a personal view, from a post-industrial perspective
+AU  - Martie J A van Tongeren
+AU  - David Fishwick
+AU  - Ioannis Basinas
+AU  - Ruth Eleanor Wiggans
+AU  - Jo Feary
+PY  - 2026
+JO  - Occupational and Environmental Medicine
+DO  - 10.1136/oemed-2026-epicohabstracts.104
+UR  - https://doi.org/10.1136/oemed-2026-epicohabstracts.104
+AB  - Objective Occupational epidemiology achieved many of its major advances in the latter half of the twentieth century. A substantial proportion of the evidence underpinning IARC Monographs on carcinogenic hazards has been derived from occupational studies conducted in large, relatively stable workforces with high, homogeneous, and long-term exposures to hazardous agents. However, de-industrialisation across much of Europe has fundamentally altered this landscape. Many of the workplaces that supported such studies have disappeared, and contemporary employment is characterised by greater variability, flexibility, and fragmentation. Materials and Methods Detecting and quantifying health effects in modern workplaces presents substantial methodological challenges, particularly where exposures are variable and workforces are transient. Addressing these challenges requires high-quality field studies and the development of innovative approaches to exposure assessment and health outcome measurement. Results Although exposure intensities and prevalences have generally declined, occupational hazards have by no means been eliminated. In the UK alone, an estimated 11,000 deaths per year are attributed to occupational lung diseases, and these are not solely the legacy of historical exposures. The recent emergence of accelerated silicosis among workers exposed to respirable crystalline silica during the fabrication of engineered stone provides a striking illustration of ongoing and, in some cases, severe occupational risks. Conclusions This presentation will describe recent advances in exposure assessment and respiratory health outcome evaluation in occupational settings, with a particular focus on engineered stone workers. The presentation will highlight how methodological innovation can support the identification and prevention of emerging occupational respiratory diseases in contemporary work environments
+KW  - E8
+KW  - E9
+KW  - E11
+ER  - 
+
+TY  - JOUR
 TI  - The role of waste marble powder in alkali-activated materials: A comprehensive review of fresh and hardened properties
 AU  - Alaa M. Rashad
 PY  - 2026
@@ -10628,6 +10792,21 @@ AB  - This project explores the use of stone, pre-dimensioned stone blocks, as a
 KW  - E1
 KW  - E7
 KW  - E8
+ER  - 
+
+TY  - JOUR
+TI  - synthesis of foam glass based on natural marble processing waste
+AU  - Тилавов Эльбек Нурмухаммад Угли
+AU  - Zulaikho Raimovna Kadyrova
+PY  - 2026
+JO  - Universum Chemistry & biology
+DO  - 10.32743/unichem.2026.150.12.23804
+UR  - https://doi.org/10.32743/unichem.2026.150.12.23804
+AB  - This article investigates the effective utilization of industrial and household waste, particularly waste generated during the processing of glass and natural marble. The long period required for the natural decomposition of these wastes in the environment increases the environmental and technological significance of their recycling and use as secondary raw materials. The main objective of this study is to investigate the physicochemical and mineralogical composition of natural marble waste and to determine its potential use as a gas-forming component in the production of porous thermal insulation glass. The study analyzes the thermal decomposition characteristics of calcium carbonate (CaCO 3 ) contained in marble, the release of carbon dioxide (CO 2 ) under the influence of temperature, and the effect of this process on the formation of a porous structure within the softened glass mass. The gas-forming processes were investigated within the temperature range of 750–950 °C. The results obtained showed that sample N3, synthesized at a temperature of 850 °C, exhibited the highest porosity of 95 % and the lowest density of 0.260 g/cm³. At this temperature, the balance between gas release and glass melt viscosity creates favorable conditions for the formation of a stable porous structure. The research findings confirm the possibility of producing energy-efficient, lightweight, and highly effective thermal insulation materials using marble and glass waste. The proposed material has promising applications in the interior and exterior cladding of multi-storey buildings, interior partition walls, and thermal insulation protection of industrial equipment operating at temperatures of up to 800 °C.
+KW  - E4
+KW  - E7
+KW  - E8
+KW  - E11
 ER  - 
 
 TY  - JOUR
@@ -12451,6 +12630,19 @@ KW  - E6
 KW  - E7
 KW  - E8
 KW  - E9
+ER  - 
+
+TY  - JOUR
+TI  - Calcium elution using weak acids from marble waste as preparatory step for carbonation-based carbon capture and storage
+AU  - Muhammad Hameer Soomro
+AU  - Ferdaus Mohamat Yusuff
+AU  - Faradiella Mohd Kusin
+AU  - Nik N. Nik Daud
+PY  - 2025
+JO  - International Journal of Nanotechnology
+DO  - 10.1504/ijnt.2025.158423
+UR  - https://doi.org/10.1504/ijnt.2025.158423
+KW  - E8
 ER  - 
 
 TY  - JOUR
